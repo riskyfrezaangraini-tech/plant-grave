@@ -1,0 +1,10 @@
+filepath,label_asli,hasil_prediksi,probabilitas,benar
+/content/Grape-Desease-Classification-1/train/Black Rot/8f9dcda2-c2cc-4c34-8032-2dfa5c74bd17___FAM_B-Rot-0744_JPG.rf.87a4af9da39b0e1ca0fa27583090dd9d.jpg,Black Rot,Black Rot,,True
+/content/Grape-Desease-Classification-1/train/Black Rot/dfc2243f-ab60-456a-99f4-4eeafccad262___FAM_B-Rot-0659_JPG.rf.d8d8fc9681f6706b1135a2651268bdf2.jpg,Black Rot,Black Rot,,True
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e9f3a45e-b9ba-4b5c-9c24-d8fa0385a393___FAM_L-Blight-4976_flipLR_JPG.rf.3b73ad5f1327aa79a7682b2e477c8527.jpg,Leaf Blight,Black Rot,,False
+/content/Grape-Desease-Classification-1/train/Leaf Blight/24bbeef4-5835-4259-b418-33fb050a7c70___FAM_L-Blight-1380_JPG.rf.8ccc9311eb5b435fedbc9e6a9896981f.jpg,Leaf Blight,Black Rot,,False
+/content/Grape-Desease-Classification-1/train/Healthy/4e7ca108-2631-452b-83bb-be0a7b32d98f___Mt-N-V_HL-6063_new30degFlipLR_JPG.rf.aff19aa4b9c55f0e671b993ae25efefc.jpg,Healthy,Black Rot,,False
+/content/Grape-Desease-Classification-1/train/Black Rot/b90e9742-8e01-4e22-9ab4-ca8425090118___FAM_B-Rot-0393_JPG.rf.ee462418fe6ed9b03f254a576dbf1778.jpg,Black Rot,Black Rot,,True
+/content/Grape-Desease-Classification-1/valid/Healthy/9ceba66a-d7b0-4ed4-98c3-37d361517a90___Mt-N-V_HL-6147_JPG.rf.9feb9c2b0e996d514cee946cbdd72003.jpg,Healthy,Black Rot,,False
+/content/Grape-Desease-Classification-1/train/Leaf Blight/f0d2a426-89a7-4d63-856e-c84996307af8___FAM_L-Blight-1600_JPG.rf.a407dc5ee891acef653e329c89a55464.jpg,Leaf Blight,Black Rot,,False
+/content/Grape-Desease-Classification-1/train/ESCA/34d0d92a-b043-424c-9d25-5a287027f64b___FAM_B-Msls-1780_flipLR_JPG.rf.d8ea5d301003a334ef449073a312b95a.jpg,ESCA,Black Rot,,False

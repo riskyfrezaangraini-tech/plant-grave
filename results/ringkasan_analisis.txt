@@ -1,0 +1,16 @@
+Hasil eksperimen menunjukkan bahwa CNN From Scratch memperoleh training accuracy
+97.13%, validation accuracy
+96.68%, dan testing accuracy
+96.79%. Model ini dikategorikan sebagai
+GOOD FIT.
+
+MobileNetV2 dengan feature extraction dan fine-tuning memperoleh training accuracy
+99.53%, validation accuracy
+99.56%, dan testing accuracy
+99.22%. Model ini dikategorikan sebagai
+GOOD FIT.
+
+MobileNetV2 menghasilkan testing accuracy lebih tinggi (99.22%) dibandingkan CNN From Scratch (96.79%). Model terbaik berdasarkan testing accuracy adalah
+MobileNetV2 Transfer Learning + Fine-Tuning. Confusion matrix dan classification report perlu digunakan
+untuk mengidentifikasi kelas yang paling mudah dan paling sulit dikenali serta
+untuk menilai precision, recall, dan F1-score setiap kelas.

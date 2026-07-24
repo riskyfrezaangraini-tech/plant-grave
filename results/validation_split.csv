@@ -1,0 +1,904 @@
+filepath,label,original_split,label_id,split
+/content/Grape-Desease-Classification-1/train/Healthy/0ca59865-f0d2-4863-b4d1-a6690de53a5a___Mt-N-V_HL-6025_new30degFlipLR_JPG.rf.9698ec38285eaa7a47b2bff2b29187db.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/8e972621-5e05-4b55-a371-80c1db805fff___FAM_B-Rot-0402_JPG.rf.bc772d82e27903426e3053581d3a08b9.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/e184669d-b068-434e-95ef-a7d59a9c47a2___FAM_L-Blight-1715_flipLR_JPG.rf.fb2f8cb23b6a60479e9b05077714e4ca.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/cfc3910b-fa97-46b3-9561-011ee6d1b164___FAM_B-Rot-0558_flipLR_JPG.rf.c3e0dfdae5ea1449673f4c0f5ab30d0f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a2718fdc-806f-4a37-a4f6-8bb90bcb3dea___FAM_B-Rot-0683_JPG.rf.2fab7c19797fda47f632fb776d07bf92.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/2ff4a275-6ea2-4643-8e62-4714a2fac1e4___FAM_L-Blight-1546_flipLR_JPG.rf.f9ef4121d48c43be833e252abfa6e3be.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/cec7f924-af25-4461-9ef2-6a9525ac6513___Mt-N-V_HL-6029_new30degFlipLR_JPG.rf.3ea6bceab779b3b4e072f91b61a86da5.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/25014ae7-b016-430a-b6a6-aa77dc3c4a8a___Mt-N-V_HL-8986_new30degFlipLR_JPG.rf.1735cb320908ee83696e3197d75e4b6f.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/5cb0aff8-6889-46d4-b283-da8f77761523___Mt-N-V_HL-8909_180deg_JPG.rf.1d6fe73db824dc4e51839cba8fddfeb2.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/7e50ddbb-6454-46ba-9c6d-c8b01f7d288e___FAM_B-Msls-1083_JPG.rf.bd695e7d66ccb7cba0f96489d3f6fb6e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/a7a1aee8-f715-4586-bc14-c739da6b2b35___FAM_L-Blight-4998_flipLR_JPG.rf.e218c7441717922509b8e22a1823ebe7.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/1c47bebb-90ac-4161-8716-78b3475cddea___FAM_B-Msls-1283_JPG.rf.0bb259368e84d3a502684515b0f7b121.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/d6b17e3c-bb9f-431c-a67b-c28e7c3b72ca___FAM_B-Rot-3461_flipLR_JPG.rf.49ecb79854a8d9c426feac2fe61ea45a.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/69a50f71-f8ee-4280-ac3e-c1d68e950c2e___Mt-N-V_HL-6165_JPG.rf.224b8dda28ad4c5ac9fcfd11831fa7a6.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/489488d6-c257-4644-aefd-37ca4eb8b615___FAM_B-Rot-3496_flipLR_JPG.rf.917b887224edc8c832e76b500a696c5b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/b66993a6-287c-4c64-abb7-543bae0718de___FAM_B-Rot-3076_JPG.rf.5f84ce4cf734fee0ba0d6c15d1b224b6.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/3c66a30a-dfa2-4907-ba71-711015c21c9a___FAM_L-Blight-3660_JPG.rf.2c69526b4d62e5c7117f3ec2767fb83d.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/e1520328-8fdd-42a9-bd49-95721a89078c___Mt-N-V_HL-6125_JPG.rf.c9e1476e4ba77d69c3c5b28f7c4e32a8.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/903c52a3-7f01-4b6d-be46-cde5909d5a8b___FAM_B-Rot-0429_flipLR_JPG.rf.0582f42f278fb3bc1f6e66933c767152.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/e8fb99f3-0c62-4dc7-b651-1f71793e0074___FAM_B-Rot-3579_JPG.rf.ac98e679b2ad0d9ff3864e932c397683.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/395ff3a0-926c-45f8-b44e-1f509e2f9e98___FAM_B-Msls-1811_JPG.rf.ecada704f10af54a840d16835d57d3b6.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/da331356-edd4-4803-9347-412929330c11___Mt-N-V_HL-6142_JPG.rf.7fee2ecd26d1e088b1746aa4986391b2.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/de422312-2639-46bf-86f4-e8f81a97f296___FAM_B-Rot-0646_flipLR_JPG.rf.0961b82ee4ed47ad43f4dccdf8fb96e2.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/63dd0b2a-216d-400a-b94c-9d3398bae31f___FAM_B-Rot-3355_flipLR_JPG.rf.5af272fba5ec737cdac6a080b68e7780.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/6dc550f9-1939-4184-8efd-4afd6508ae3c___Mt-N-V_HL-9026_JPG.rf.aaa919aaf11676c1f2e5eb3b8bd90dbf.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/98bf4a96-9c54-4fe8-b749-ff883f5566e2___FAM_B-Rot-3450_JPG.rf.97eee953985f52b26c9aca988cdd4283.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/ce477444-5531-480b-8d5b-3e998b73ef26___FAM_L-Blight-4892_JPG.rf.ab3602035bdee6fc5a465c2e5e427415.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e632519e-453b-4a90-95be-1e60999b5251___FAM_L-Blight-4935_JPG.rf.cd84e031eb5bd9ca8b6d8227a92aa32f.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/ESCA/2160dd5f-c134-440e-b03b-db71a9a9a64a___FAM_B-Msls-4308_JPG.rf.4b525a83c7b1f40269f58ea1c07d41a8.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/e7d466cb-8bc3-4b43-9f59-8eea814de5e8___FAM_B-Msls-0959_JPG.rf.04731fc3c118d5623c44d7e5e00538f9.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/9da3eef1-ae8c-471b-b21e-6cb2392a18b3___FAM_L-Blight-0800_JPG.rf.1c8605181830603eba7f878ff711b2c4.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/0001aa74-bbd7-433b-a900-1dccab39d521___FAM_L-Blight-4508_flipLR_JPG.rf.9e504f26e0000ff85adb22e455f6ba31.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/1ccd890e-9e06-44cf-8495-8f229e7bb89b___FAM_B-Rot-3614_flipLR_JPG.rf.c486b40ff6b50342ed0c46b0a1c3178c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/1725a647-0866-45be-bd9f-e5add660c340___Mt-N-V_HL-9083_90deg_JPG.rf.b57d965889d00cc15be46502c095a8df.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/9733dad1-a4ce-43a5-a166-70dd361df8e3___Mt-N-V_HL-8963_JPG.rf.45553cb1b8a0bb3d5cc6e69b4eb0d78f.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/dead31a7-e533-413b-abb1-73a687145bbe___FAM_B-Msls-0827_flipLR_JPG.rf.e8490daed1b2a7d49fb3627707751618.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/32bb6f54-7655-406f-a60f-88767f8f8b83___FAM_B-Msls-3944_flipLR_JPG.rf.a0db3d81cfa62f23b82fb023ef9e2a15.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/b88e508b-a46e-47fe-96b1-050985624390___FAM_B-Rot-3522_JPG.rf.573261a2a8c3b7a1e595184b3e8b98b6.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/c3f3a5fb-b1a2-4a6e-8240-157afa9c7620___FAM_B-Rot-3240_flipLR_JPG.rf.477a62817bdfc72b858280ff75f2606e.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/ESCA/c77571e9-ed04-4517-b419-43dd600d90d2___FAM_B-Msls-3836_flipLR_JPG.rf.2bfeb41b21b030cd8549abc25d0653ea.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/1b9b236c-8b25-4473-b3d3-e83c7218cb3b___FAM_B-Rot-3290_flipLR_JPG.rf.9c84276eab4e4abb4ced533753048f77.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/eecf59c3-7fed-4403-b6e2-f2f4ee967768___FAM_B-Rot-5050_flipLR_JPG.rf.9fe734a08c99fcfe450367f83637ae87.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/04416a29-13a7-49a0-9ab3-f2725ca7b671___FAM_L-Blight-1481_flipLR_JPG.rf.4b6e3eeff3e53a2ca32ebcc591225cc1.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/ccbc65da-e98d-4478-b7d6-3eb08e0180a3___FAM_B-Rot-0324_JPG.rf.ade1be294dee3624f6e79616f1615e5c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/695de180-6556-46d3-a77a-1b77fcd8887b___FAM_L-Blight-3768_flipLR_JPG.rf.6ab49cdaf7f0579401e8131d1c41a1bd.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/5b2c9b7e-4f3a-4850-bd70-35230df9c794___Mt-N-V_HL-8933_90deg_JPG.rf.b7bafc7e0f669d77a5ae058ad3ce878e.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/a3c0ea9e-826f-4898-a614-e2ab42ecd1bc___FAM_L-Blight-4701_JPG.rf.7b47a0f51a26037a8d298815359819bc.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/ddf56736-b01a-45bd-90d8-04c8713b6dbe___FAM_L-Blight-1389_flipLR_JPG.rf.98a2696e5091b3cf37bff387dfa4120d.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/944da534-67c1-4f04-8fa7-1e11492736ed___Mt-N-V_HL-6186_new30degFlipLR_JPG.rf.23f2c60342e9247a6be78430df994f66.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/efe1eba2-52c3-4399-a851-3095e4d1e86a___FAM_B-Rot-0633_JPG.rf.10ed4ce41e2efe7b3cf952e6c4d015e7.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/1665e179-a04d-4c61-8a64-d228e0344b62___Mt-N-V_HL-6073_new30degFlipLR_JPG.rf.54832f9f703b426dd0a3e899a394a56f.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/862c537a-d751-47bd-9c2c-385f7e9a9e97___Mt-N-V_HL-6054_270deg_JPG.rf.bff5e2c8429c406dbb326d47f843e104.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/662bff5d-6113-4081-9505-ec31cb1d36eb___FAM_L-Blight-3747_JPG.rf.faa8dadd23133f171b09cebaae9c6696.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7ad894ca-3f99-48ea-9470-fb98a41d8b67___FAM_B-Rot-0327_flipLR_JPG.rf.9fec24d1cf0e2d2bc99e007727112155.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/6efee67c-958d-49bf-9482-e7466ca092c2___FAM_B-Msls-1014_JPG.rf.7fb997b74c234e2a805081119a654ead.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/e03da34f-e1f4-4117-952d-d55fab631df1___FAM_B-Rot-0354_JPG.rf.878cf50f2b8601cd4bba0d532b711c23.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/63ea4ac8-0f7a-4daf-9fbb-3084b626cf21___FAM_L-Blight-4821_JPG.rf.b1e3c333c26830327a9114b9718cc89f.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/b5aab138-11f7-4f77-8a41-0f8f06048654___FAM_B-Msls-3801_flipLR_JPG.rf.c03bdf9d5629b282154b73f5e87e198a.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/34447994-b2d2-4a3e-b23f-8234c197dab9___FAM_B-Msls-4032_JPG.rf.c08953a8fb48d6e71685f0d910c510ab.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/10c69f64-73f4-4bb0-9319-b660ffb60e11___FAM_B-Rot-3545_flipLR_JPG.rf.e1db3e742bee825d403c26d1bd825576.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/e3797a5b-d64a-40fc-bc06-34c6ebb6ced1___FAM_B-Rot-5014_JPG.rf.cbf0e563544d804f0cf22c9d0d3986bf.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/2dd116dc-661a-45dd-9c22-8729914ac0dd___Mt-N-V_HL-6047_270deg_JPG.rf.f29e975c25506ef781209d5907e64ebf.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/4ba82cbc-912c-438c-ad90-de34fa13953b___FAM_L-Blight-3699_JPG.rf.985191ea09a7a03b5284632bb72b4345.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Healthy/954cafbf-1b60-4806-bb67-b51799ed369e___Mt-N-V_HL-6090_270deg_JPG.rf.fd1dc35dae738ea67185933f7e3acc58.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/aede1b98-1f1a-484c-b14e-e4309f11d991___FAM_B-Rot-3039_JPG.rf.ea98c3f61c6774c97927ee3f6f64173c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/db98cbec-5d70-46b9-88f8-37d03cfd4342___FAM_B-Msls-4188_flipLR_JPG.rf.185342d93eeef270a7e288574d94a999.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/ba941513-ca40-4291-8312-2728ac7b17cb___FAM_B-Msls-1006_flipLR_JPG.rf.2863d83ec73029ea77edfea5b107ea31.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/3a4dd05d-a912-4c16-a679-f00028a0d7b6___FAM_B-Rot-5011_JPG.rf.971c613b83963ffd9af2951d173750f5.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/fabd2864-3431-4f44-b3bf-fa3af593fe05___Mt-N-V_HL-9002_JPG.rf.9bec9719d2952ea61f08a45054b8f235.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/6639a881-3f47-489b-a2d9-3d55b1556c36___FAM_B-Rot-3451_JPG.rf.1c772370a4f53d4d5a471319dd3715e4.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/12ad3257-385c-43f3-bed7-629d15c7d581___Mt-N-V_HL-6104_new30degFlipLR_JPG.rf.a6f9604b56b0cdff38464ca481ef4cc8.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/test/ESCA/bf607e80-310a-4111-8ca1-30ba05d06d47___FAM_B-Msls-3919_flipLR_JPG.rf.9bd6f77685a9d0237064a60e5b4dcbee.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/dead31a7-e533-413b-abb1-73a687145bbe___FAM_B-Msls-0827_JPG.rf.74f203a82e9e76e820140e0117fcaf69.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/74df1acd-2549-415a-82a7-b699e577a2bb___FAM_B-Msls-1280_flipLR_JPG.rf.3fd226cbf01308ea84f5a0e13faf58c9.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/e687a2ba-111d-4126-aa95-f2a2c0cca8db___FAM_L-Blight-3671_flipLR_JPG.rf.65066352ff29eeae804bd7b13ad884b1.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/de452695-b608-4edf-96a1-70e2e238d7a8___FAM_L-Blight-3738_JPG.rf.b9c2da7e7abad2dff9056fa7a1f6fcc5.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/4e32244f-8e20-4788-8c49-93e971113104___FAM_L-Blight-1512_JPG.rf.d281bda261e8b7bbe1e5fa55bcd17df8.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/6f771370-1fb8-440e-a23f-4e0f29dbd65b___Mt-N-V_HL-6150_JPG.rf.85572f7cae36f82f146dd026b7b2105b.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d97cc032-e3ac-42f9-be28-9e090a7e551d___FAM_B-Msls-0969_flipLR_JPG.rf.096b2599ecfbb129e381f50f68f75c67.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/1a2da798-3f89-4379-90b0-d04951adb782___FAM_L-Blight-3645_JPG.rf.fb8287b4a7696d1d2101dab88888af51.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/test/Healthy/72cd93bf-63f6-476a-b3ae-43af2006c9f2___Mt-N-V_HL-6132_JPG.rf.93710097ab19f5fafdee75008dc0424e.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/5c74cb8c-adfa-4221-bbb9-bdc15edebadc___FAM_B-Rot-3086_JPG.rf.f354697a5fb0b05808995d20b255acdb.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/e2dca6ce-4b58-4850-b6c0-1f15189fe944___FAM_B-Rot-0431_JPG.rf.d6a1903435f4444950742ccd78db6474.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/1df5b726-df30-4f40-919e-5866855b5e98___FAM_L-Blight-4770_JPG.rf.cd2585dd8d1e1405979cb7115fdccfb4.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/5944b318-9a85-4b97-a873-32366cb30c54___FAM_L-Blight-4612_flipLR_JPG.rf.f2cfce9e74aabb7df661beb5a651314c.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6508907b-9a28-49bd-ba19-06bd6ae06827___FAM_L-Blight-4620_JPG.rf.ce749f32d33ff3aa6b79f5e059d1c6a3.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/b49f6eaa-9503-4f6e-9aa7-fd2bb607b865___FAM_B-Rot-3034_flipLR_JPG.rf.bb4af13b9ed49fd3539c660e85f3f131.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/7a4d0c96-378b-42d6-bb9f-649f75207d6b___FAM_B-Rot-3070_flipLR_JPG.rf.1b3368a56d8297f1be96adeaeb97b4df.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/105c3d19-bb40-4917-8c19-cb3cb38a172f___FAM_L-Blight-4586_JPG.rf.ee2ff5d7267c00a525726117d8ea2c71.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/bd43f935-acbc-4880-b05f-bbb0eaa1cafb___FAM_B-Msls-4223_JPG.rf.aa7727630e52825b45732ba348085d89.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/bd615424-a586-49e0-b807-ce0989710f84___FAM_B-Msls-4048_JPG.rf.bec31b9cc5196d791b29bf8ccb2f0b0a.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/4597e55d-b339-4598-b1d0-63f001748aab___FAM_L-Blight-1693_flipLR_JPG.rf.dd7f2fcd82fa507c828a0877b115b496.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/ec930fce-3e79-45eb-a0bb-af2acce81c11___FAM_B-Msls-3846_flipLR_JPG.rf.9121766cc49013ccd8ef039ae9d13202.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/3eafad58-96bd-45c9-b3ed-c92637b3a580___FAM_B-Msls-3966_JPG.rf.a0e65487e70e1fffba0b43ca009fbe84.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/dd00817b-ae0e-4ac6-92c0-b3f7a9a272b7___Mt-N-V_HL-8923_180deg_JPG.rf.b9e7b02344ffd9c80a65f66f5e4774d4.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/a8ec6329-e6b7-444b-a88a-0c3843989477___FAM_L-Blight-3703_flipLR_JPG.rf.c476816cdb2ee619d63b8c4026c6a598.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/06175772-4b28-4cf5-b973-f4a593772024___FAM_L-Blight-4531_JPG.rf.c57f0c084c7a47c7b5de40b705e748a2.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/96642ae2-81d8-4b4e-bda8-ac2c221253e9___FAM_B-Msls-1229_flipLR_JPG.rf.f98f172171564c2d1f6a964bf65ed52d.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/b80580f7-8e3e-4a81-ae32-df854d6ae3a8___Mt-N-V_HL-8978_180deg_JPG.rf.eccef01a844613087b17b2e8e3f0a644.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/730e8bb8-d186-4a98-83a0-61176d78cccb___FAM_B-Rot-0551_JPG.rf.954c20a7e1a107125b8e1a9b1b0a0728.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/aae5ff25-df76-4516-b5c4-8f9232eaeaed___FAM_L-Blight-4955_JPG.rf.2a16721a0820847c06487a6157b57545.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/933d5cab-bd77-40e2-bd52-ceec675ec1dc___FAM_L-Blight-3774_JPG.rf.36f61ae20ca56234c8b546825714f9d0.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/3ddda3cd-d7c3-436d-aecc-11f6d6aeee39___FAM_L-Blight-1711_JPG.rf.c0dee25a5779c6baa670c5c0890723ec.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/6fc1d60e-6a35-4669-a0bb-d4d12e4e504b___FAM_B-Rot-3194_JPG.rf.6c69260bc8ddf3fdf56e2488249e36aa.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/fb12efe4-4fe8-42e3-bd92-27cbd29497a0___FAM_L-Blight-4567_flipLR_JPG.rf.a7f8fd0e317e5be2206c1bd200dbffa4.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/10ac6129-104c-4818-8497-b617119ac54e___FAM_B-Rot-0612_flipLR_JPG.rf.5bb3b89e23212d44abd6f35a209f8ff2.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/1b9b236c-8b25-4473-b3d3-e83c7218cb3b___FAM_B-Rot-3290_JPG.rf.59e4187a3d1cc861386afe318f0f85a4.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/89db9e1c-2cb5-4ccd-b50a-f78dc007c380___FAM_B-Rot-3043_JPG.rf.714ad1bfccc36a2f6584490366814f61.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/342908ce-8cad-40e9-a422-d7744e079292___FAM_B-Msls-0869_flipLR_JPG.rf.8b8912a9f217f0d595cf0fc6cc2e5c77.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/66f6bb0c-ff8d-42a4-a3cd-e0a23ab02761___FAM_B-Rot-0405_JPG.rf.141483bfbd7d3169c4f89f5b3e7b8623.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/9fe9e1f3-69b7-4798-b86a-fabc95ed4f01___FAM_B-Msls-4256_JPG.rf.a2d955da455331f9ce98285ade5158f1.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/cf52cd17-7166-4fee-a861-465425a83baf___FAM_L-Blight-3632_flipLR_JPG.rf.5a2348781a8f71d921611728c99c9c7d.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/6af6c1ca-f911-4083-81e7-c3b46ab60888___FAM_B-Rot-0674_flipLR_JPG.rf.9564212cfb90433138e9d0b23e2d4785.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/e491942b-9db9-4a03-96a6-875ef89f65c9___FAM_B-Msls-0904_flipLR_JPG.rf.71bce0c6e88eb762f3d698b96ab3ebc5.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/cf52073e-d45d-41f5-87fd-c781ba37fdf7___FAM_B-Msls-1753_JPG.rf.98d259492dae4c2008933e75a867f243.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/24520679-fa56-485a-931b-321fbb50863e___FAM_B-Msls-1814_JPG.rf.bc6396ed83f9d462856628d564b0069b.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/749381a1-3499-448d-acd2-c9bf4c158037___FAM_B-Rot-2998_JPG.rf.b4e35892e212ddeb218d8e80f1683c0b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/b1dab25f-063e-4ce2-bbda-fdd6d662dce9___FAM_B-Rot-3164_flipLR_JPG.rf.c495ffeea193679403523bcbd3ed1444.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/test/Healthy/29ffbe00-4f75-496b-8bb5-dc1be1eb73b3___Mt-N-V_HL-8956_new30degFlipLR_JPG.rf.fd30e4f631e274e35c35414fb62377af.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/72bc9384-a815-44a3-80ca-3ce58fd7f199___FAM_B-Msls-1136_flipLR_JPG.rf.235b3141163a16339902f5b2ef2564b5.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/ec0d638f-53ff-44b6-bfeb-12d0188d46f3___FAM_L-Blight-4622_JPG.rf.b3962ebabfb3fb980059a48ce716718a.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6de7714a-0a56-4510-8088-3962b457a4fd___FAM_L-Blight-4580_JPG.rf.b420167ce6cd38c1741a9998c6a62102.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a7274e97-1a7e-4446-a127-7f0f3f961bd5___FAM_B-Rot-3248_JPG.rf.2397004fa575525d77cc862ece70ec66.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6fff9ba3-40b8-460e-abae-f7a22d890047___FAM_L-Blight-4585_flipLR_JPG.rf.ab6d0c2dd71bf234750d18ac106eb87d.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/de5b642b-8598-4827-b9bd-b528fa031b96___FAM_B-Rot-3499_flipLR_JPG.rf.1a229c557607a42e75af4cea5e16163a.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/019e7c07-16e3-4584-baba-5d38defdfb2a___FAM_L-Blight-4742_JPG.rf.19b86a3853c881ada979c2c8e5b981f7.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/2b4a92e2-a039-45eb-ad1a-ee9914dfeefe___Mt-N-V_HL-6177_270deg_JPG.rf.0d369960435b504c05b226750cb71ba8.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/13172b3a-e110-4928-b396-04db23cf85c6___Mt-N-V_HL-8924_new30degFlipLR_JPG.rf.b8f595f9481c92a6dd99b6f62367f03f.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/bdbd53ee-405b-4ebc-9027-1adb40940e56___Mt-N-V_HL-8912_180deg_JPG.rf.e0f377fe9e7d4ab29f3086e7f6db80c4.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d909a1d2-1dd0-4e86-8494-f7eaee687cb3___FAM_B-Msls-4049_JPG.rf.16410ef03c974a8eb5d3389f46c3e0e6.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/c2e20419-2c86-497b-96f9-f47d435ec1a8___FAM_B-Msls-3800_JPG.rf.73dfeef5875f6b13a195429cf60384a1.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/8ec33d2f-9a5e-45a8-93f3-0eed57944d7b___FAM_L-Blight-1377_JPG.rf.46188c2cd0e184c4fdb2f7e9a014973a.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/54c4b168-dee9-4c20-8b41-3aed28fd3aca___FAM_B-Rot-5089_flipLR_JPG.rf.5b80d8d0da45eaa4652380bec2796641.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/d01f7d62-fa36-499d-9876-914ae1a8827a___FAM_B-Rot-0475_flipLR_JPG.rf.fd3e06d3989bd829872e846469a135e1.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/d232a29e-e702-4b4e-b568-f022ffd375c4___Mt-N-V_HL-6158_180deg_JPG.rf.f624c46033616f58a571ccb659d14c3d.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/7b2c7c27-0773-4a19-a834-f196edbf5217___FAM_L-Blight-0811_JPG.rf.61b332bdad584ecdaf7848109b0a975d.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/76093e41-436b-47ef-a2de-1f6b28f48df2___FAM_L-Blight-1497_flipLR_JPG.rf.a84efcf12c6f747993db9b010b431dc0.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/93ff6a6c-91cb-4c91-a334-3fbd3ba82c46___FAM_B-Rot-0660_JPG.rf.f047ef7bddea4b98fd106973a36463b6.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/ecf52a0a-9f08-4a06-8718-844e61ba3628___FAM_L-Blight-1688_flipLR_JPG.rf.5c803e7e8d0e72868e9dfd2cd2964f35.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/b4c5de4f-b36f-4b4c-a796-9177e3f9acd6___FAM_B-Rot-3066_JPG.rf.6ed9602a9c6c500e6bd3292a18178ac7.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/4a2e44c5-aa80-4052-bc4a-5d6324ae5f3e___Mt-N-V_HL-6207_270deg_JPG.rf.a5aef29a57590e6aefe02f6ef4aebfd6.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/96287166-5b9e-4f13-aa33-02b0b1567379___FAM_B-Msls-3979_JPG.rf.6427f34d2fa6b3e5e08223d6e4dc3353.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/faac5322-c170-4608-8f34-c3b6f74d7e19___FAM_B-Rot-3296_JPG.rf.e7d2f939638c500c0ede9992051cff06.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/52bb5946-964f-4dce-a8b8-8c01bdd8737d___Mt-N-V_HL-6078_270deg_JPG.rf.7f595f3864332df046148fcf69447c7d.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/062d27c7-8c0f-4ed9-bd63-e506d9965281___FAM_B-Msls-4200_JPG.rf.18e76055c46568dba89e29ea4d915b26.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/71aabb3f-c8a6-4e20-8dc7-7f00202f931e___FAM_B-Msls-0829_flipLR_JPG.rf.35f47e11efe208ed431e750a7a5770be.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/5fccb358-a1fd-4cdb-a9a8-da8b2a3e184c___Mt-N-V_HL-8954_new30degFlipLR_JPG.rf.2ae5c0ce67c0b85d6167f82b9222fb3c.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a3dd7197-e0d4-4900-9918-2ca8a517e1e4___FAM_B-Rot-5101_JPG.rf.d4d28d1a982690ee32030c233441b14a.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/562500d7-cb82-409f-b681-4224beb1d7b8___FAM_B-Rot-0372_JPG.rf.317de0ca84a8feb74c875dd2efb4e293.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/746bd127-28d3-4392-86bb-0bbc9db50478___FAM_L-Blight-4558_JPG.rf.b7e7a9e88dbeabc6760df139945fecf0.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/c08c3e56-4192-40a6-9b51-8733e642dafa___FAM_L-Blight-1422_JPG.rf.ea2e31cc02e384370a9a187f07f3f005.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/86dc1164-1a35-40ac-acbf-bf89cab0a4cf___FAM_B-Msls-0852_JPG.rf.e2cd03fa63244952cc0cce8f05ae8ba4.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/765ec43d-a790-4470-afc9-ff1ba4eb7214___Mt-N-V_HL-9112_270deg_JPG.rf.1e08dae3d906ccbced89b9ef51b37b38.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/f99fb4b7-78bc-4c3a-a76b-4b25dec56864___FAM_L-Blight-3647_JPG.rf.dbd61453bb558472c098743f2208c6dd.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/ca7cf312-1d36-4e41-b29f-b9879b7519f1___Mt-N-V_HL-9100_new30degFlipLR_JPG.rf.ac3206d8a22e2102048db49714436bd6.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/62a898be-2abb-47e8-9750-fecdb4ba2f7a___FAM_B-Rot-3257_flipLR_JPG.rf.d9a181d3c2941d4e27b79c2b5f930e39.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/c377ab20-ff8b-4bee-9092-5034fb558910___FAM_B-Msls-1204_flipLR_JPG.rf.5c8f8bdc10b1e383becc1cc01d616c63.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/ee4bbe95-5ec0-4c54-897b-5351c3a9af2f___FAM_L-Blight-4946_flipLR_JPG.rf.0298ed1ab8d2b4cbf6d2d8fe8765b388.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/ESCA/66aff794-a2db-4cc2-a5d2-f78c6e10ef73___FAM_B-Msls-4086_JPG.rf.073a23e4907fd7a3f4254241ae3b147f.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/71716cac-f399-4ff6-add3-da5442f07b64___FAM_L-Blight-4599_flipLR_JPG.rf.2515586c99119e17989ae723952cfdcb.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/61a531ba-3d52-4af3-8828-c2dbba4d3b1d___Mt-N-V_HL-8941_90deg_JPG.rf.f920f1af953a2d39fd1ace612f268e1a.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/b0789876-5db6-45f3-a8a6-9631017b7312___FAM_B-Rot-0546_flipLR_JPG.rf.451fd7b367db1fd6f3b87c28907607b7.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/fff99912-2321-46f9-9f81-20f0e9296776___FAM_B-Msls-4353_JPG.rf.6537e892e4f05f847dbd994e4e82fe1c.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/33ff42ab-8ff7-46b6-baa2-7b7b6ae799af___FAM_B-Msls-3965_JPG.rf.ae41d9fdcc10a83ac46596580f7a6b4c.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/f5305b02-0f2c-44a4-a572-69a00304687b___FAM_B-Rot-0714_JPG.rf.1a356a7ae6142b985734f7c27758dce5.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/ea5af61b-357a-4c7c-8b60-b44f334d8f56___FAM_B-Msls-1813_JPG.rf.afb6329faa03c96032179f79fa1e2f58.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6a5b455f-4dce-47d9-b376-ee72e3cbe562___FAM_L-Blight-3789_JPG.rf.976ee8962b6c5389a3e9737a11654573.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/50c9b177-aa65-4acf-b0f3-2423aa0ec904___FAM_B-Msls-4497_flipLR_JPG.rf.4a734618bbfca7377666dfd3cf2fe452.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/dfd258d1-9d63-4c50-b3fd-7c1737257a35___FAM_L-Blight-4514_JPG.rf.110175128a8893a746a1b23d545702e3.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/bb06e7a9-9abc-458a-9238-cc3566fbe354___FAM_B-Rot-3581_flipLR_JPG.rf.91d7ebfad6fb8ef742c691b9417e6031.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/35b05f58-cb96-4d85-b5b7-9c03c84862b3___FAM_B-Rot-0351_flipLR_JPG.rf.62ef284abcf277c476bda404efea93be.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/8e9f476c-e7ea-496e-a367-d384d1be2654___Mt-N-V_HL-8995_270deg_JPG.rf.4338faddac6d837ae4d62f87d327e6a7.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/0a274d5f-9705-445d-a580-a887447ec353___FAM_B-Rot-3147_JPG.rf.a2e3c3fda397d91827ecc5dfe3dc52d7.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/43256f66-6c1c-41f7-9505-890ed9dbf4c2___Mt-N-V_HL-8980_JPG.rf.edfd468c8a1d5a2b09d4db87b66fa238.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/389058a6-634c-4cdb-a17c-8385b36dacd9___Mt-N-V_HL-6030_180deg_JPG.rf.d24b0edb74cc7ae4fe67c68068718c35.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/42bf9097-071e-4553-b794-f18ebd5ecd82___FAM_L-Blight-4885_JPG.rf.56aebe102664bfd8136c12bb84ad2512.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/578e5a2b-6f5b-4e30-b726-f8000c0136d7___Mt-N-V_HL-6129_90deg_JPG.rf.2572401d4076f331352fd580a328e7b4.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/d42dd1a5-4763-4d95-8de0-285dd4a7c0a9___FAM_B-Rot-0608_JPG.rf.28117db9d4614a9760a89c2221f8832c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/a58dadba-775a-4053-8261-16a071479d1c___Mt-N-V_HL-9027_180deg_JPG.rf.30d4fc304dc05043dadfd5d70a89cc0e.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f68b4819-a7d1-4a58-b19d-f13d8884f6be___FAM_B-Msls-1160_flipLR_JPG.rf.745ab4547a671400c05fb750e4e6cad5.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/ad9a833c-4242-4945-a92a-9d68e758ad6c___FAM_L-Blight-1544_flipLR_JPG.rf.600ffc953e497fc3f7e632dca11dd9d2.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/db30d682-f460-4b64-b26c-8149cffea144___FAM_B-Msls-3796_JPG.rf.6354f54b6268f8aa96f436483759478b.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/375a9558-432c-4bdd-90b2-96a1d533f93d___FAM_L-Blight-0771_flipLR_JPG.rf.6eb095462df98f5ec5bdba3442409aaf.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6e29151c-f16d-4280-9c61-438d65b47d0c___FAM_L-Blight-1553_flipLR_JPG.rf.f68ce5df55bb54e8b945cc6ec6868dfe.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/193708fa-4888-4c3c-8f58-5b0464042c99___Mt-N-V_HL-6202_new30degFlipLR_JPG.rf.0d0217287cba194ef266764c4f8736ea.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/4559bac5-ad03-4813-a521-84b03ae84a5b___FAM_B-Rot-0335_flipLR_JPG.rf.d60b6ec3cf9a8a21e823f847e2dc8c1a.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/357f9b61-fb6e-4a4f-9fa4-c3ca396033a1___FAM_B-Msls-4276_flipLR_JPG.rf.0ef59c97b6f07714c6a7f4d433020c17.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/e4852b88-474d-45a0-af73-54443db119f3___FAM_B-Msls-3883_flipLR_JPG.rf.ead8d7929e8a04c01aa482fc56ec11cc.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/a3f8d893-6d31-4115-bd62-c6af363e8f6c___FAM_L-Blight-4760_JPG.rf.7100a27dfec22d18658f0beff8448bdc.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/49dd07b2-ae4e-4e36-928c-a5bdb4577431___FAM_L-Blight-4700_flipLR_JPG.rf.bf90afd8a59d5d5a6eb7c0b038534d41.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/734e19d5-f306-48e5-b477-dd1e59bd468b___FAM_B-Rot-5026_flipLR_JPG.rf.a4476dddf1ee79784b2d2ef948c4cb5f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/c431d237-0d9a-42ea-b51c-953341859808___Mt-N-V_HL-9109_270deg_JPG.rf.e2d3903bcab7135899b9d5daa10fde00.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/71119c61-edcb-4e12-93ca-4e10ab0c42c7___FAM_L-Blight-1562_flipLR_JPG.rf.ff1203a921eee8001a7766182a106e4e.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/a8decd07-d7a5-44c5-9ba2-c357b70ad322___FAM_L-Blight-4924_flipLR_JPG.rf.cced99177dcb09d91c9637b92b90543b.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/26164e5c-d4d9-469c-a182-e43a7acf843e___FAM_B-Rot-3053_JPG.rf.9d69fbc14e2d9139d777c58c64c1f22b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/fed74aa9-511b-4958-824b-41066b2e5406___Mt-N-V_HL-8918_180deg_JPG.rf.a0af1147af104dda5bce1f26d1c60ffc.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/803231c8-5b48-4a7e-930a-134141e2075f___FAM_B-Msls-1257_flipLR_JPG.rf.5b28d9fd885a57e5f1cae882d87571c1.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/996560b8-816d-486d-af99-7777c85ec89d___FAM_L-Blight-4835_JPG.rf.bbfd942025ba8c2b3638a02389309119.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/ae6df1cf-7135-4945-9a20-bf17a2519e7a___FAM_B-Msls-1759_JPG.rf.09531c8001e6e5ca922434cba6fad4cb.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/b57b3a18-da12-4b34-b0a7-6b2dfe58871f___Mt-N-V_HL-6065_270deg_JPG.rf.c9049463d6624fc1150da0923ac5106a.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/test/ESCA/d0c1b69d-19fd-4e4a-9201-303e8b2fe39e___FAM_B-Msls-1271_JPG.rf.856a2733687739b55458f72dae86bc0e.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/aee361f6-d591-4c9f-9c66-a16c22523f8a___Mt-N-V_HL-9107_270deg_JPG.rf.db4ef705bd1fa94277ed26a8c92162bb.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/670313f0-b36a-4151-9d81-ae1cd9ee812c___Mt-N-V_HL-6092_270deg_JPG.rf.c5a4bb71442a1523967a838787aa4991.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/8392a4e9-5994-4044-aebf-3a333f63fccf___FAM_L-Blight-1540_flipLR_JPG.rf.1842899d720e7c4a9a3312d37ce7e0a5.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/da9513b8-5974-4ccc-8a64-3c6c9047010a___FAM_B-Rot-3541_flipLR_JPG.rf.267866774e528da2726c5d871944fd97.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/f217425f-4318-4f3d-9222-a2c6e20c0393___FAM_L-Blight-4762_flipLR_JPG.rf.e5a56d9b7f309100a7fbf1775185132b.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/99edf5b5-3b65-47bc-8eb9-c9ff2582a28d___Mt-N-V_HL-8972_JPG.rf.a6adbb2cbc83f430871fed40f00dd80d.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/432f337d-5b28-495e-af5a-38e7f6142600___FAM_L-Blight-1587_flipLR_JPG.rf.535a780fa1993882eefbbeaf2db05d14.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/d966ee8e-abdc-4841-94a5-ae1bed9da16c___Mt-N-V_HL-9094_180deg_JPG.rf.8e15dca0471f854fd97cc7977bd37ece.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/fec549a8-893a-4561-8b83-0966cd018fee___FAM_B-Rot-5054_flipLR_JPG.rf.e34fe9cb6f49b15516f337836f0298c9.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/26501e64-7ac8-4060-8a99-e7636c9a58e3___FAM_B-Msls-4379_JPG.rf.a8be338cefc1d7c51d4126db90fdb513.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/883258f4-f61d-413f-8231-f2cf18947b72___FAM_B-Rot-0459_JPG.rf.077097fa6aadc9cc0711e4d3041a8f23.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/f90f64a4-437d-4673-a51f-4c5660999921___Mt-N-V_HL-9066_90deg_JPG.rf.d4182c31b0288bafa430287ab668eff2.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/4abb1e67-c8e6-4313-a9e5-119fe08b4be3___Mt-N-V_HL-9029_90deg_JPG.rf.7dde795a5e9c7a2264b1cb9792cb1e23.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/e4855d02-b355-4468-9e76-e46b062813a3___FAM_B-Rot-3215_JPG.rf.6d7bc8629a872752c57fbb70d045c7ee.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/0bccb5cf-5095-47ec-b4db-3e345d0513c9___FAM_L-Blight-4991_flipLR_JPG.rf.0b303619b223f4896c39c17c1793affb.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/61fff4d4-7012-4171-bfed-5ca53f55abdb___FAM_B-Rot-0352_flipLR_JPG.rf.d4758e4c2a6957521e537b9cca775cb4.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/ed5c8c75-0e44-4f65-b25c-05fb69b16655___FAM_L-Blight-1592_flipLR_JPG.rf.53cd48ec6104fbbb64f17321a93281f7.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/305b038a-47d1-4684-9973-b62e4e893744___FAM_B-Msls-1189_JPG.rf.dc8243118dd31632631a8046cc9d4edb.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/f6bca207-2928-4753-b867-ec5f25361334___Mt-N-V_HL-9113_JPG.rf.cbfa94d0e0dc909f7a90471f1a46378e.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/258f5fc8-e002-4270-933e-b7b12027122c___FAM_B-Msls-4316_flipLR_JPG.rf.711c94a181c58de2e7026963d831af52.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/956aa1d2-9d30-4551-969e-cd40e81e82f8___FAM_B-Rot-3252_JPG.rf.b4ca7dd53b51cc5b50a9445f9d06a807.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/af216e79-31f5-48e9-9fd5-817fc86b694a___FAM_B-Rot-3018_JPG.rf.67f4679edb0b6e49993368515c2abb14.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/775225fd-1aa2-4791-b0e1-c4173c1ec949___FAM_B-Msls-3802_JPG.rf.e31961a97c971e4c6b19e83e41ff4317.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/8941a904-fa8c-4764-97d8-2a44d786dbcb___FAM_B-Msls-1331_flipLR_JPG.rf.503ddc57f2da96a9f51ca23994b4b6ae.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/test/Healthy/aca0406e-c5ec-421e-a265-3d88d13b3bef___Mt-N-V_HL-6182_270deg_JPG.rf.f05e2ea50b0b953cdff427310b0fa718.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/70121004-1287-4ebb-89f0-fb15219eec96___FAM_B-Rot-0490_JPG.rf.9ba9bab6f96180ed860c8bdb45bdb57e.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/2c0330a4-9a3c-4edb-8c52-cf99f94abe9d___FAM_B-Rot-0669_flipLR_JPG.rf.81c34db12e2db029a3b5dfd2ed274139.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/78428025-b8be-4035-b358-92dd99fb0d04___FAM_B-Rot-0476_flipLR_JPG.rf.794d3306c71e20f05f9a3472afeecb7b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/d8785cc9-3792-41f4-b929-55497d96fd3a___FAM_B-Rot-5088_JPG.rf.5f9ad0a39f3303e77d562cae1dae5384.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/2b4fc052-eda7-442d-af57-82e8d9913a45___FAM_B-Rot-3105_JPG.rf.a498cf92c0f8fef214dfd79bf8c5d66a.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/150f2f38-a17a-4d8b-9ba2-406c8d2e7b8a___FAM_B-Rot-3119_JPG.rf.a2237f11c9a0e3a52ef869f16f2dca2e.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/6acf2de1-9910-489e-b856-95bc36d5e37d___FAM_B-Rot-0754_flipLR_JPG.rf.b1ffc5ffcbb4d66417fa629b442e4aba.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/bd88082c-b059-4087-88f4-b6ba9cbf07aa___Mt-N-V_HL-6124_90deg_JPG.rf.fee8e36694777bdb880544944461538c.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/90c88154-0510-451e-bab0-7cf705fa0576___FAM_B-Msls-0912_flipLR_JPG.rf.1b1abfe6fa44629c69d96bb1ec418fb4.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/Healthy/fdf4cdd9-cb41-42de-a73e-87301576fade___Mt-N-V_HL-9000_90deg_JPG.rf.1852e966cff4498eaebf82a7325a4ce5.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/9bb0f3ca-a987-4ab7-b642-68b559efcb2f___FAM_L-Blight-3772_flipLR_JPG.rf.e6727d023871941c3747b5206a55dd54.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/20e25c4b-f2ff-41bc-b8ed-27e04e057db6___FAM_B-Msls-0865_flipLR_JPG.rf.fbdeccf745bd81331605fb50cc9d5f26.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/d4378ee2-b739-4faa-9e85-7f1d37c49f4e___FAM_B-Rot-3134_flipLR_JPG.rf.10fb5d794a5685c85afdaca7b5e0de0b.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/3212eeb2-e75c-45a3-9211-6147cd370274___Mt-N-V_HL-6041_new30degFlipLR_JPG.rf.e123d15e4c71472c84dd670ad3e3d9c6.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/e5d39f9a-1cb4-4a2d-8ba2-c62349312532___FAM_B-Msls-0928_JPG.rf.dcd090ea324ab9193ca2fcd7d4c3bb67.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/7fbb0b77-ca88-47ce-ad8e-83923e8e816c___FAM_B-Rot-0385_flipLR_JPG.rf.9e0b6513285ce08c3e8e8ffb263b2e46.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/3cf73c3d-e012-40dd-b93e-3b3540c0d6c6___FAM_B-Rot-0741_flipLR_JPG.rf.8eb0d14ea35120ff404f0ffc61e8e712.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/6011c005-bfc9-44ff-b852-0b69a26aa5e6___Mt-N-V_HL-9131_90deg_JPG.rf.5ee4c773dd72b3d561a3775e099d6dde.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/8df2aacc-2426-433a-8fcc-f83d8ead0f94___FAM_B-Msls-1858_JPG.rf.fa56bfbc069f28c32c8ab23639dbda47.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/4fdd1c1a-33fb-4409-8fbf-40f416abfde9___FAM_B-Rot-3272_JPG.rf.bb39da6601ec710f726c1c38c30c585b.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/3a6620c9-6cf4-4848-b674-3475b312aaaf___FAM_L-Blight-3740_flipLR_JPG.rf.69760dcbc11e52349f3cbb18262bb29f.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/90ef5d0f-2546-415e-aef4-daf452fec1be___FAM_B-Rot-3387_flipLR_JPG.rf.2de29a66ede9ad15bd4de9f51363b574.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/b7b4fb14-c350-4c88-8a2c-2e35c239af6a___Mt-N-V_HL-9051_180deg_JPG.rf.a86b391de326ca043293cdc0d44e890b.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/1fdf78d5-6036-4c48-b395-d41868e89f46___Mt-N-V_HL-9102_90deg_JPG.rf.a45b725e60d7d6c5f1c974ff3dda0716.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/793f26c8-77cd-4134-939f-655a290e7e6c___Mt-N-V_HL-8925_new30degFlipLR_JPG.rf.1a5f0b86501441b6fb3f811390225555.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/6403257e-bb41-435a-b504-172008b08625___FAM_B-Msls-1064_flipLR_JPG.rf.00999c80f51d840766d2021739419330.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/ee301b2c-ea9d-4758-96e3-956c58102bc0___FAM_B-Rot-3198_flipLR_JPG.rf.4d3fec9a9ef38c4fd0c44df4e41e94d3.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/5a34ae02-5068-4439-8da3-9147945ea635___FAM_L-Blight-1455_JPG.rf.b096df4e62a5cd1cfccb1079b741e782.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/26df4ce2-e8aa-44e6-9e0f-17542b61e005___FAM_L-Blight-4738_JPG.rf.b96530b03726a405b47c90457c87d6de.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/9032af33-e986-4152-9ec3-2aafef4a603f___FAM_B-Rot-0709_flipLR_JPG.rf.cbd8be55b947b99006068167220deda2.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/54ad35bc-3a1a-4cca-bc1b-167888ccbefe___Mt-N-V_HL-6056_90deg_JPG.rf.da319d5b1c1e93052f74154330cc7d0e.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/b297f494-eb0a-407f-8edf-25ecdbf278bf___Mt-N-V_HL-9022_270deg_JPG.rf.7a0cdc6f59f0a84322b629b19a92cee5.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/ebaef57f-4abf-4f25-8434-c94e4658a2d3___FAM_B-Msls-3825_flipLR_JPG.rf.a7c826904112cca4b620bf189fa8777d.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/d780bed0-2dcc-4bfb-bc81-8fdeed0b52ad___FAM_B-Msls-4066_flipLR_JPG.rf.7c529d13f7517b63586c897215a8f841.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/905fd9fa-f170-4ad1-a8ba-4eee444b384f___FAM_B-Rot-0363_JPG.rf.cd9177fab392795ed2925231475a49ed.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/8f838b46-d591-4247-bf64-982e45e1a699___Mt-N-V_HL-8952_JPG.rf.4e571128ddc954ebb12c9521c4ec7139.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/abf00723-a8e1-41e9-9fa6-0c73be7d0854___Mt-N-V_HL-6208_180deg_JPG.rf.e4a80a955c7a782e0db6d844429d9220.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/de63ae94-76e4-489c-94fd-21199e6f7732___FAM_B-Rot-3251_flipLR_JPG.rf.899cd80ea1ca0ac00e1b7c0da5e10f37.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a3dfcf0a-ac90-4036-9fee-9862f13c0783___FAM_B-Rot-3372_flipLR_JPG.rf.88f9b40423903d3bee9a9dfbe872cff5.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/1c453594-a071-422c-a733-49aa167bac99___Mt-N-V_HL-6118_JPG.rf.ea65a5a53458570991c06bfdd19649fc.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/4b91056f-d3f6-4bdc-9387-7f8458993878___FAM_B-Rot-0757_JPG.rf.2d4206878b452f3fbbc0a1671c64bd30.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/test/ESCA/e2c64b23-1337-472b-968e-4dd493800979___FAM_B-Msls-4362_flipLR_JPG.rf.b3ac0868422f95e1a4deb0b1b540161f.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/9da3eef1-ae8c-471b-b21e-6cb2392a18b3___FAM_L-Blight-0800_flipLR_JPG.rf.d991f61201861232ac9dac7766cc16f9.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/63a683df-44e9-410f-b04c-c07220e3b9a3___Mt-N-V_HL-9089_90deg_JPG.rf.960e8c0a530bc5027e901c5e83c98e76.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/cc8ea399-d7a8-4470-850c-b8ee0ac965fd___FAM_L-Blight-1539_flipLR_JPG.rf.bb985e286b1b7ccb72a2c6b39b6e19a9.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/4f2e0b9d-ad36-4b62-a475-66f13ce3320b___FAM_B-Rot-0492_flipLR_JPG.rf.5dab187a350961425e85967490b1ae7c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/2846635f-28ec-400f-94de-b50c735f20e0___FAM_B-Msls-1216_JPG.rf.549519878e019b1bf1021303f882b80e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/b827f370-606b-4430-b3e0-aa120862c3a0___FAM_B-Rot-3300_JPG.rf.c59344af687d1c6d91b952c1b0f6dd2a.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/3c593da4-e1df-460c-98a9-2bc71df670d5___Mt-N-V_HL-8970_180deg_JPG.rf.fb6162e5b858d97a6b3e58625c42d034.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/71af6c2b-b3ed-4629-8aaa-7b60187caee1___Mt-N-V_HL-9069_new30degFlipLR_JPG.rf.ee7389c8db5f33f45296010800a39687.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/test/Healthy/393e4626-fd31-45aa-a67d-bb71837332ee___Mt-N-V_HL-9130_JPG.rf.a15748e73a89da23b2bcab757616d9c4.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/3b069a0a-572e-4ea8-b43b-092eca68a263___FAM_L-Blight-4957_JPG.rf.a0f70d50085e32ae4b3d69fe5c141a5e.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/64f1da10-84e0-472c-a863-777e37da5f49___FAM_B-Msls-1295_flipLR_JPG.rf.722791d3033b87fb0ff7f0f8e701bcaa.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/06334f9c-abb5-4ded-b731-3588a818ec85___FAM_B-Rot-3497_JPG.rf.187b130101dde4a05fa9465a7e7a6f1e.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/1ba7bd6f-531d-4c76-a297-ce93ce7b7d98___FAM_L-Blight-4637_JPG.rf.99962247c95fb85b53f8f753178ec963.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/ff99a93a-ec9b-4a6d-a5e1-1a015cada478___Mt-N-V_HL-9057_new30degFlipLR_JPG.rf.8efcd7036ec5f1ea8d862ea225995a88.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/3b944fae-8e65-4abc-bb3d-744642d3da10___FAM_B-Rot-0438_flipLR_JPG.rf.5e45616d7bee0c0fecf98fddfbdb7c04.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/bae4a493-664a-4de0-ba94-772f8053e6f7___FAM_B-Rot-5046_JPG.rf.6498fa39358c15c7e831a378d959ab46.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f2412a05-edfd-4958-9d3a-85999a712eb5___FAM_B-Msls-0890_JPG.rf.753ce4b777cf14b4a5c6a3fe385258c9.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/4a0e8241-b8c4-4e01-ab1b-7b8ff77f4b6f___FAM_B-Rot-3118_flipLR_JPG.rf.18038ad5cd42a52dcaca56d8234d95e7.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/862c537a-d751-47bd-9c2c-385f7e9a9e97___Mt-N-V_HL-6054_JPG.rf.0ff0f1ea66f5a15c0b9c84199de53dc7.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/61a284a2-14f0-418e-9ded-73b34af1652a___FAM_B-Msls-1298_flipLR_JPG.rf.4f1571d9dba0544639f53ebef7aebc89.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/bd88082c-b059-4087-88f4-b6ba9cbf07aa___Mt-N-V_HL-6124_new30degFlipLR_JPG.rf.cbcf0fe8f5144b239dc1855fb82dc933.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/9b9de786-29d7-4585-9760-76ee562530e3___Mt-N-V_HL-9063_JPG.rf.ac3abeb77f26f9d5db23b83e9bb367d5.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/290fc735-ee93-4ce3-83cf-a04670ddb6b0___FAM_L-Blight-4563_flipLR_JPG.rf.9172da265cf839eb4a4c0b606a79c68f.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/1b3c8d82-8471-4b90-955e-69a487f135ae___FAM_B-Msls-0835_JPG.rf.a6428a6f321286ed2689d201ba251876.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/5ce9d6df-162c-4488-9b80-eadfcbd1d02c___FAM_B-Rot-0563_flipLR_JPG.rf.b14367ad42bbdf1710b41392a7d855b6.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/6fff9ba3-40b8-460e-abae-f7a22d890047___FAM_L-Blight-4585_JPG.rf.49453a569d95fd2c41e1d4aa198b9f03.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/b4783ca9-6f90-4616-8b2f-61b2afb68fc0___FAM_B-Msls-1851_JPG.rf.2fd6170c28896206e0195de3b725c59d.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/48ef2bb0-a34e-420c-884d-c5f59d666a74___FAM_B-Msls-0965_JPG.rf.76c694cebb81206a1ff191fa0ae5ffec.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/9a65f651-1b87-4580-b00e-41fe31f950f4___FAM_B-Rot-5055_JPG.rf.327ae12119766d17cc9a3c4c0b4d1a93.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/c1b6eb39-5db5-4d52-be6a-b3fe18aeb1ab___FAM_B-Msls-4058_JPG.rf.447aee59e998784c4639a85a9a2e1072.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/de972c6c-f2a4-485d-89e4-c8123c3c4545___FAM_B-Rot-3078_flipLR_JPG.rf.b94a688f3681941c9fcfcf5d51d71f68.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/1f9ead63-93e5-4379-885b-b2b57352202b___Mt-N-V_HL-8938_JPG.rf.8a86a7408e710e30aefebaa4fba288e8.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/975e5d90-87ef-4ee5-93a5-8c63d0635245___FAM_L-Blight-4882_flipLR_JPG.rf.c2b34bbf88b36f6bd50fee9353e1a9cf.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/d61f8828-71c9-4f3d-85e7-47a33b2fd3fe___Mt-N-V_HL-8906_90deg_JPG.rf.1cc43e6b45a025d77ab4b72884feb33f.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/61035474-7322-4ef0-82f6-9fbc8deed18f___FAM_L-Blight-4604_flipLR_JPG.rf.5685069916410e40e370733a7875d45f.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/f241eaeb-5b01-4357-840e-3b7e4ff1a539___FAM_B-Rot-5080_flipLR_JPG.rf.20b31f3d84344a319f0d9f8f4fb3f730.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/8eb4a448-b517-4039-b736-9f108157de73___FAM_B-Rot-3596_JPG.rf.dc8232eb250fba4a93fa4f37f30332fb.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/314a8a7e-9409-4e3c-9be4-e00156db4d19___FAM_B-Rot-3542_flipLR_JPG.rf.9ccd06b992240de54f732d5dffe5b64e.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/025a9fa7-827a-43c3-a82f-66d9cbfb2055___FAM_B-Msls-4282_flipLR_JPG.rf.30f29205d7a58d512c8a836c95ff6370.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/116c65e1-9d66-4aee-b151-6b8cd8319c2d___Mt-N-V_HL-9106_270deg_JPG.rf.1736c95702dc93eadeec4f8d2e751603.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/9502b5fa-3a8e-4a02-ab2b-472bda40bda8___Mt-N-V_HL-6149_JPG.rf.fdb373cfadf1497bb4a7b5567e8b1831.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/d68b653c-4fe7-49ee-80d4-1f0c84092242___Mt-N-V_HL-6077_90deg_JPG.rf.f987aa4a80f5896f46cb120768be4509.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/4abb1e67-c8e6-4313-a9e5-119fe08b4be3___Mt-N-V_HL-9029_180deg_JPG.rf.92274533f899aeaf663e2c5d924ae30d.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/58fc7167-055e-456d-bd41-23c26fbfac25___FAM_B-Msls-0996_JPG.rf.666150593aa7301f02bae3be359896be.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/c00ce9a9-0b56-40cd-abd1-c415a159a736___FAM_B-Msls-3997_JPG.rf.078dea8779f4ee76310a696e93915abe.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/aa1db1a9-86ec-4107-9d40-9ae12e52798e___FAM_B-Msls-1353_flipLR_JPG.rf.23a2652fd3a0671c8464a7fa8e6cea93.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/Healthy/6cf81f1f-7f6b-4e06-a0b5-c466e840feed___Mt-N-V_HL-8930_90deg_JPG.rf.90bb58865be9888cae2605cc49afda77.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/6ef4c20d-ace6-4edc-9326-ffa3258a96f6___FAM_B-Msls-0863_JPG.rf.1dacb32af6eaec6538bb3029a3b09e90.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/1a2da798-3f89-4379-90b0-d04951adb782___FAM_L-Blight-3645_flipLR_JPG.rf.7b3f5d5f936a29c2ce8a9b08f03d7408.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/2535a8a8-1676-482d-bf8e-6f4c54f87fc6___Mt-N-V_HL-6080_new30degFlipLR_JPG.rf.da910dc4afae41ca3c2ce1488d82699a.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/test/ESCA/d21ba060-6f5e-49cc-a1b9-0aa63758e9db___FAM_B-Msls-1201_JPG.rf.e7e61af783ea527fce6ce5036b533858.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/386f8bff-7dbb-42db-80f7-fc36fc226a97___Mt-N-V_HL-8981_JPG.rf.39efae63961f849e44c4c64ebe39d509.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/c6dbb518-e949-4289-87a6-a1ef0fe0cccd___FAM_L-Blight-1661_JPG.rf.318d858ce6a7fe62bd6fb07cf50086a2.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/3ec62eb5-098e-4b3b-987a-16e31c4d84ab___FAM_L-Blight-3642_flipLR_JPG.rf.0b9d48c27e74023bc96fd73666d5163c.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7be2d885-f2a9-4336-9eb0-f2c2e9d879f4___FAM_B-Rot-3343_JPG.rf.707fd65e940f2ec9d6537c09ccd4d3fa.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/9b979112-411f-4bf3-94cf-b3d99382a046___FAM_L-Blight-1495_JPG.rf.6acb19d51b2d9accdd72f68c14ac7046.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/edd9b7ce-dc36-4de7-bd53-1a074a07deb3___FAM_L-Blight-4766_flipLR_JPG.rf.cd61cf502fd05c4e19fedf39db6d3072.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/bf1ff91d-aa47-4517-b52c-b0310dc0e727___FAM_B-Rot-3284_flipLR_JPG.rf.66a77a2fde19de68cf4fd98d4b3edf5c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/18e68e49-97d7-469e-b86f-eb8814aad525___FAM_B-Rot-3328_flipLR_JPG.rf.180334ef66cdd10884031f74b015d645.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f1714153-3c89-4109-9a89-e813c975ba9e___FAM_B-Msls-3942_JPG.rf.a7ce37da7c188ba05f2f3b520ffdbc61.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/97c0552c-1cd6-4813-9608-3735b9867f98___Mt-N-V_HL-6046_270deg_JPG.rf.d33ae2984e716fc0b70dcca9ae8c2031.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/f19cbf6e-443b-46ff-ade7-0d11114f72c3___FAM_B-Rot-3448_JPG.rf.f9f60a4dcaabacf30bbcc71e8740975d.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/d38af614-ae61-4ab1-917a-3ff67ad7707f___FAM_L-Blight-3677_flipLR_JPG.rf.022a913d7c2c4a615da0c062d67af4a8.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/1b332769-d8c9-4f5b-b21e-171fcc9f939b___FAM_B-Rot-0640_JPG.rf.3d8ce4ae517f5a9a5cfeaa2835917c99.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f70cfa32-2743-4026-81dd-d27ccf5ab155___FAM_B-Msls-0822_JPG.rf.7691a1edc7375103427d1fc1b64cf57e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e22e51f9-b834-413a-b6d0-afd6a4743dd9___FAM_L-Blight-4911_JPG.rf.2aa66abad3c73a2395f09840e9faf731.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/4abb1e67-c8e6-4313-a9e5-119fe08b4be3___Mt-N-V_HL-9029_new30degFlipLR_JPG.rf.e988901c9cae2cc5f981486578b32cfc.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d780bed0-2dcc-4bfb-bc81-8fdeed0b52ad___FAM_B-Msls-4066_JPG.rf.b844627c0a03967d0ac37045c95cd5ae.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/44d764ce-4415-4ac9-adbd-bfac34bb7f48___FAM_B-Msls-0987_JPG.rf.83472a24d219378b6314f825f10256a5.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/80aa474f-fb0a-4eb8-a842-a9dbf58245a1___FAM_B-Msls-3869_JPG.rf.4f6f05e9146154f2f482e679b0270344.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/80bc3455-9ec0-4ec7-8681-10a063facbae___FAM_L-Blight-3688_JPG.rf.e6564bfdb2a8481bce6c6c0ef46f4275.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/5735a4b0-0307-4bae-86f5-d02a2988d7f1___FAM_B-Rot-3536_JPG.rf.5b3496fc7e956ce2a21335127426f327.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/5367d0e4-7902-4dce-bfda-eeb0c9195873___Mt-N-V_HL-9092_JPG.rf.696e70ef9095627e7738a5ea23401604.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/9a011731-ddca-45c9-929a-666bd7b85515___FAM_L-Blight-1527_JPG.rf.e2c6b0dca593fe1631a5234591775ee2.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/dbe00dc4-d6c4-4e0a-b493-f2c4935d1826___FAM_B-Rot-3490_flipLR_JPG.rf.d35189d604439472ac74d0006f6bdc53.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/bed370e7-2f48-4102-81a0-4e960d47d8c9___Mt-N-V_HL-8936_new30degFlipLR_JPG.rf.2642f10fa4b9e1e3528fc1be4c391b83.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/0cc3eac2-1289-4aee-9936-b541ca7fbffa___FAM_B-Msls-4234_JPG.rf.625964b6b110414c5849aed08fdf1c1e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/38160b05-b803-4dda-a965-7d8025d50a3d___FAM_L-Blight-3633_flipLR_JPG.rf.daab7ad154f190fa5eb832eb57f8e1c9.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/c377ab20-ff8b-4bee-9092-5034fb558910___FAM_B-Msls-1204_JPG.rf.b7a2fb3cf9dbd59b5eaf03b8171b1e24.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/5357899f-3e00-47f8-9cd4-4137502a8bf1___FAM_B-Msls-1359_JPG.rf.82a5b2ac91ff85a539f72a5ab47a0c53.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/cf01898b-cac1-425f-b9e3-482b8f3e82b9___FAM_B-Rot-3176_JPG.rf.e965a2a2cbea9f073c47771ac5f4a52f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/1bfd9629-5de7-4311-b732-e45ce0af7326___FAM_B-Msls-4437_JPG.rf.25d4d59084e25d7a5c44cb209f1712af.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/50555c5d-bb92-4113-9468-e51028c75633___FAM_B-Msls-4305_JPG.rf.595b45cbb23e8ff25a47475125a4cb11.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6ef1c3be-ce3e-416a-ba51-d7b6b53d3faf___FAM_L-Blight-4969_flipLR_JPG.rf.edf6377329f9b4e97ab540d6e01110d3.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/42db0476-e97c-4ac4-8b5d-032eeb27c3c8___FAM_L-Blight-1687_flipLR_JPG.rf.79d557e4c2503176ed92a1b4c67e4505.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/ddef4fe1-5b44-4ac1-b5a0-9e5c00d3c8c2___FAM_L-Blight-4839_JPG.rf.3de5612fbe97cb2496da945182b0cbbb.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/0e71501f-c486-4511-8c3e-ab4d863f9fcf___FAM_B-Msls-0931_JPG.rf.6a7353de59c8b8a1e03401b349ead623.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/edb0ff9e-80c1-4e03-901d-9549726afdc9___FAM_B-Msls-0875_JPG.rf.e53d386db584f6baacb7dc0b47f282ae.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/091c3fe2-2340-4159-a040-77cfad36c862___FAM_L-Blight-1515_JPG.rf.e4557fb419eccf8b6b92c2094b909c9f.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/862c537a-d751-47bd-9c2c-385f7e9a9e97___Mt-N-V_HL-6054_new30degFlipLR_JPG.rf.7d0e7ffbcaec033dcae89a013be17f29.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/58fe8e64-2302-41da-8ca9-25ec0e943fdb___FAM_L-Blight-3653_flipLR_JPG.rf.2fbfd6eb40b5c65d93ddcede7ea44464.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/26df4ce2-e8aa-44e6-9e0f-17542b61e005___FAM_L-Blight-4738_flipLR_JPG.rf.4a719d4d42ee74759bd9ef927ea7e6c9.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/789501fb-f627-40eb-bb6d-ffc25e179ad0___Mt-N-V_HL-8908_JPG.rf.7ff303f740f610446a1d49a97ad1b674.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/2e183dc3-809a-42c9-90ea-4a4275245e4a___FAM_B-Msls-1732_JPG.rf.e6e3cb1df46056e02c318cf9903ab564.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/10101516-c385-4a77-9abd-38ec4fa98085___FAM_B-Rot-0712_flipLR_JPG.rf.9386ba6188bb1c3fadbf12a621e2a282.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/cd1f81ce-181a-4fb2-82e9-5f3dbdb184a1___FAM_B-Msls-1302_JPG.rf.a006bbae48e1c71c5c15b433bb994117.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/0de97f68-547b-494b-89dd-a0b921256a28___FAM_L-Blight-4506_flipLR_JPG.rf.e5a8c2215a376ce9a94d9a89c2f8b1dd.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/c362dd4e-b223-4906-a14a-11ddce70383c___FAM_B-Msls-1792_JPG.rf.77d67707ff2e9992acf567451d9411ac.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/893a171f-1d96-4843-a4f3-b23ceac864ca___FAM_B-Msls-4481_flipLR_JPG.rf.cc9ad7a43396d1faac9a322f63a79c0a.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/58d4a2f5-625a-41e1-87ec-885441b56cd4___FAM_B-Rot-3533_flipLR_JPG.rf.566f7a10c0de3e09dfe5724fe02cbca8.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/59f88755-a95e-42a8-b7ec-5e139d4d7d0e___FAM_L-Blight-3689_JPG.rf.6112f8bc5bd450f0acd27ee505e74682.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/82d5e07a-a967-47b7-ad10-b8386b898230___Mt-N-V_HL-8927_new30degFlipLR_JPG.rf.f6a0a26e8e610feefd80e25b5aabec79.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/3c9400ca-c13d-40a6-8417-ecf9115ca85b___FAM_B-Msls-1289_JPG.rf.eb11ae8256fd7e5ab552259c62be789f.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/37c03ad3-b659-4dd3-a402-68e4d9e64201___FAM_B-Msls-1008_JPG.rf.d58fab3721ab11a09349b01ae3bac189.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/0ac1749b-6c4a-4a60-92d4-f4e957cfa4b4___FAM_B-Msls-0887_JPG.rf.4112df5a479d2e1788e202611422814d.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d23d29ef-a8c6-471e-bbe1-7ab6608c214d___FAM_B-Msls-1173_flipLR_JPG.rf.465e3913e49fda69e59815db3ac79286.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7a587206-10d9-4f16-9398-8e97a41d44ec___FAM_B-Rot-0349_flipLR_JPG.rf.1b523b438b94e71c4e6516cb4588d992.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/e4f51f0b-69a3-4446-bf0f-2aba1d283196___FAM_B-Msls-0868_JPG.rf.0108757177a6b4fd80f8384c17cd441b.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/78a1df6a-ff1b-4c20-94e3-47ed66dd6b4b___FAM_B-Msls-1772_flipLR_JPG.rf.ea87ad3613d2821f98fd32b51bf15970.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/0bdc5e46-cdfc-4e14-910a-dbdb3841634d___FAM_L-Blight-4784_JPG.rf.0e03ee8c0bdfd0cdbf7b0f5adc856682.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/ESCA/08e2699c-362a-47cb-b2f4-dd050eb7a35b___FAM_B-Msls-0889_JPG.rf.8d2a1e7131ab5ddb3c6d165663865407.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/345f02f4-0d5d-44cf-ab60-24dbd9243e2c___Mt-N-V_HL-6071_180deg_JPG.rf.92dab632ab3488bc0225b417c6c8ced5.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/2850cff3-e262-49b1-af09-051e76e19fa8___FAM_B-Msls-1336_flipLR_JPG.rf.b75c93712fa3722743571fb62732e4ac.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/d5d5532f-7fbd-4e8c-9d72-66e3a46abf69___FAM_L-Blight-1662_flipLR_JPG.rf.f0038ed6e438fb2cf16bf0d983083914.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/41683bde-b97c-487c-b342-ed4cf21d129e___FAM_B-Rot-3017_JPG.rf.3d2d757770c0834e83203cf8b37efcc6.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/e3b3c787-05ed-4ac5-8c03-8b68156d3ad8___FAM_B-Rot-3394_JPG.rf.19b2287402984a5758f7b11d3f9727a8.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/3de46830-0f75-4e2b-bb64-e09b13f4f578___Mt-N-V_HL-6145_180deg_JPG.rf.072925991e3a96137810e4af6a68a363.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/2691980c-7324-49e2-85b3-dbfa0a283f2a___Mt-N-V_HL-9019_180deg_JPG.rf.7e2aa5b30fee0156625636b03ad6c118.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/72318b05-dfc5-4e88-bc18-441ba70efeda___FAM_B-Msls-3803_JPG.rf.0cb505e7c055e2c739a29137d8160849.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/96eadf61-e96b-453e-b31f-49eed46b3b99___FAM_B-Msls-1254_flipLR_JPG.rf.720eb9e45f119692d5ac4776983cf07b.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/1fdf78d5-6036-4c48-b395-d41868e89f46___Mt-N-V_HL-9102_270deg_JPG.rf.4dff2e2f54acbcde3b2a3014067e81b0.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/2d1327cf-7a91-4baf-b3b6-42517c795c9c___Mt-N-V_HL-6171_180deg_JPG.rf.f897f25e0d26a599f520cceae2aaf8b3.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/b0dfd9ec-fa42-4ca4-ad8b-76be947df409___FAM_L-Blight-1683_JPG.rf.79204ce593a6fe661ad08760bc2e1713.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/629195e5-85c1-444f-bd02-0fb635586d8e___Mt-N-V_HL-6079_180deg_JPG.rf.08e205aee3ec9e62d898768432102be3.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/6ff46c3b-bcbe-4a9b-8286-425cb92cb2ee___Mt-N-V_HL-8947_180deg_JPG.rf.b27b86636aa7213284526947a034f5c6.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/test/Healthy/30ef1555-5cbf-4516-a2ee-aa2f43343810___Mt-N-V_HL-9120_JPG.rf.d8f9b0a171189ed93a248e268e2ff44d.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/913fb01a-40e2-454b-bc87-aba0669633cf___FAM_B-Msls-3910_JPG.rf.ac8ed9b2e781cf075011179376ac937d.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/89a2ecc2-8ecd-405e-ab7d-7ab6fc20c99d___FAM_B-Rot-3201_flipLR_JPG.rf.740448425aa35b2fd9ac2376386a5c2c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/9466c0cc-2ae1-429e-b07e-eb75b94b2cf9___Mt-N-V_HL-9080_new30degFlipLR_JPG.rf.a1729114d365a96cd85fc1de375d3e90.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/436af3f7-4b6b-451b-a8f8-0b5049828384___FAM_B-Rot-3625_JPG.rf.6958f502461f79298c37061d04a83f70.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/ESCA/c1b12f56-f989-4b9f-b980-77a5d795a322___FAM_B-Msls-1032_JPG.rf.2dbcbe7364399a72a5424b7df69793d3.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/3220429c-841d-4267-90d5-1a23d658d068___Mt-N-V_HL-8919_90deg_JPG.rf.2597ec5e26f6fa5add9a80cbffb0feea.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/bfd1909d-6235-41a4-a24a-eeea9ffdd0a5___Mt-N-V_HL-9042_270deg_JPG.rf.647f642a59c435235a92801257a29809.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/8ef47bf0-a5e6-417b-aeee-8258c743b892___FAM_L-Blight-4938_flipLR_JPG.rf.b0eacb2f80cb42297593d3973eeb13a3.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/789501fb-f627-40eb-bb6d-ffc25e179ad0___Mt-N-V_HL-8908_new30degFlipLR_JPG.rf.b13c3bf9451be9bef8be85c2c70eec35.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d1c14c9d-d5d7-466d-9b86-d7603b981c08___FAM_B-Msls-4123_JPG.rf.77d85076e36bc84e3345fa3b9d037547.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/50a81b79-f8cd-4697-8035-3b79948ab0f3___FAM_L-Blight-1692_flipLR_JPG.rf.377a758278112e8d13cef75d0b20225c.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/ESCA/beeca78d-371f-47d0-bccc-6e229653dec3___FAM_B-Msls-1769_flipLR_JPG.rf.65cde40847655f0b14ae3d2928db0d5d.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/8bb24787-f86e-4c6a-90aa-cfebf35878ee___FAM_B-Msls-1024_JPG.rf.b072c28afc5861381de9885c375e0f3c.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/9c9ae952-4031-4fb0-9f79-fc9272a7a1fa___Mt-N-V_HL-6141_JPG.rf.17b5e90e754721acb91c4328324bb777.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/28a93822-184d-4d73-9fd1-1c3ebf1e72fc___FAM_B-Msls-0861_flipLR_JPG.rf.80ffdd95fa7d8a0653873f47bbef8bb9.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/834c5a94-6bfa-4d91-be95-1269bc6d7ba1___FAM_B-Msls-1082_JPG.rf.f9e665b17b9d5b5582dfa3bd8337c462.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/e9074b27-fc6b-428b-81f0-53aa32111ba6___FAM_B-Msls-4400_flipLR_JPG.rf.f9fe8806fb1543cbac38c96cc49b1e76.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/3e2c729c-fe61-41a8-beb6-e30ce5038c24___FAM_L-Blight-0792_flipLR_JPG.rf.b61fc383f5e34243919aad960d57f1ec.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/bd1db14c-9be9-4a60-9b0f-3d7c79f33847___FAM_B-Rot-3052_flipLR_JPG.rf.e4b3e900b17125661779522b28172523.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/e1193127-604a-403e-b241-29e2d8dc2fee___FAM_B-Rot-3511_flipLR_JPG.rf.ac9c8388890bfe7b589484b68d1eb4c3.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/62d0106c-d1a5-42af-a712-7f0137fae9f1___FAM_B-Msls-1186_flipLR_JPG.rf.da2398292dce89fe605f3fa99c1438dc.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/c24fe968-c13f-46ca-add1-c03828f54cd3___Mt-N-V_HL-9103_90deg_JPG.rf.69ea3168b9789dff2b27e7711d7c06a9.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e1b01c6e-aca3-4c23-928b-3fa8d3512ee2___FAM_L-Blight-4615_flipLR_JPG.rf.d791a2c6e87732d6666dc3d2c46016d9.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/bd4b74cd-a367-441c-9a27-89c0a93e60cb___FAM_B-Rot-0460_JPG.rf.1537589d084980cf58930b61003938dd.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/fdf4cdd9-cb41-42de-a73e-87301576fade___Mt-N-V_HL-9000_270deg_JPG.rf.5ea403dd0bda8480e5958427981d2789.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/8e191f24-c740-4787-9b96-a8c64b6392a4___FAM_L-Blight-1494_JPG.rf.59504e24a5244e57641d74ca14c64bce.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/68fcaa87-1293-443c-bfb1-9251ee547303___FAM_B-Msls-4190_JPG.rf.d2aa23f0fba02126f1e02276d48bde38.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/08543f74-9c1d-415b-aca8-fbda007f0361___FAM_B-Msls-4343_flipLR_JPG.rf.c6b305067ed5a95a3644bb3cb4a3e14c.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/06534733-e694-4772-96bb-70bcfc14780e___FAM_B-Msls-4253_JPG.rf.347e53105e0b5b2509a86807e64ad488.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/765ec43d-a790-4470-afc9-ff1ba4eb7214___Mt-N-V_HL-9112_90deg_JPG.rf.71692e0f5ad8a541cd6fa61f744e2acf.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/e3e9c916-84cd-4180-9a11-8476f5e50956___FAM_L-Blight-3704_JPG.rf.725fb569a2d85a76f0385e121d601820.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/5cb78300-8d43-473b-815a-594ac8640737___FAM_B-Msls-0954_JPG.rf.114d3a5387d5cc5a0159cec4dd58872f.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/b827f370-606b-4430-b3e0-aa120862c3a0___FAM_B-Rot-3300_flipLR_JPG.rf.05e3fa763de863dad6741a9d43535617.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/01cdbd4c-bd3e-4277-8e84-60700397daaf___FAM_L-Blight-4755_JPG.rf.8844bbd8aa700ec301d94e41f452854d.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a709f4dc-abb4-49c0-a75a-e761fbd075fd___FAM_B-Rot-3504_JPG.rf.c0760b1c8531feafb962219d0bb53ee7.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/02f95acb-5d92-4f2a-b7ec-3af8709ee7c9___Mt-N-V_HL-9078_JPG.rf.349f6a0168076b867bc9af87d72d6bb2.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/002e4d32-15cf-4350-bfba-dde7c8992392___FAM_L-Blight-4740_flipLR_JPG.rf.3a9ae1ed291920ba887bc681eb158eee.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/12ad3257-385c-43f3-bed7-629d15c7d581___Mt-N-V_HL-6104_90deg_JPG.rf.acbb7b85cad2cbf34faf8da5e159a0f4.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/e554b5e2-8856-4e0e-be67-102f6845b1c9___Mt-N-V_HL-6089_180deg_JPG.rf.1ac12916e8a79e66339e85c272355bf7.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/8825b04c-e83d-4868-8534-d37e7fac087a___FAM_L-Blight-4889_JPG.rf.ee90133c7203926fec218d950d789833.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/27336e68-c6e0-4546-9a21-723f04f0aed7___FAM_B-Msls-1351_JPG.rf.1d921b0d703a11f0af770e388bf0e894.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/b556f11d-115a-4bac-8120-05195ac42e1d___Mt-N-V_HL-9123_new30degFlipLR_JPG.rf.75e8b828f9eb8fe09b457796caa2eb8c.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/b745c08c-5668-4cb0-a8c3-9c6a46b56fc0___FAM_L-Blight-4582_JPG.rf.8a246c75314601a118af1ca66463c8e5.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/b88381f5-59e1-4b0d-9b9d-57a3f3460b9a___FAM_B-Rot-3100_JPG.rf.40f267d84f1b84e75a06244e4de55f3c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/42bf9097-071e-4553-b794-f18ebd5ecd82___FAM_L-Blight-4885_flipLR_JPG.rf.f70899d01bb44552d57da80b101bafe2.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/5e7f9bb4-3617-4506-8176-dd3bd3a866bf___FAM_L-Blight-1658_JPG.rf.41231699b2be54e3db2f1387679550a9.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f21538e8-7615-4629-9bcd-3ad47cc60c42___FAM_B-Msls-4465_JPG.rf.6b9abcd5ed260b8687ac36fa3b455556.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/940385d0-bef0-4d8c-857e-e93fbd9eaad4___FAM_B-Msls-1757_JPG.rf.3f5dd5d6708075b26d03d61f788cf0a6.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/b80580f7-8e3e-4a81-ae32-df854d6ae3a8___Mt-N-V_HL-8978_270deg_JPG.rf.86079c5e35c8131b8105adcb8f0983eb.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/f00f7ab3-5f23-4088-90e4-c6dcbb08333b___FAM_B-Rot-0588_flipLR_JPG.rf.0fba8c8ffd4972e49220974206a9f48d.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Healthy/d9399e07-dc4e-4c86-af6d-a74a4bccc089___Mt-N-V_HL-8984_JPG.rf.85f1be65fd829ba04e504d46373b732b.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/289f758c-b609-4e31-a1f4-c97620497279___FAM_L-Blight-0794_JPG.rf.8905f54ac1671e1a2ccb395f57075f13.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/73391930-644d-4cee-89cc-cb9c6adf1b4c___Mt-N-V_HL-9036_90deg_JPG.rf.b63d6d63b9dcadba434865f4a682902b.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/78428025-b8be-4035-b358-92dd99fb0d04___FAM_B-Rot-0476_JPG.rf.bc148aac297d164ab875b84efcd7e44e.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/beeca78d-371f-47d0-bccc-6e229653dec3___FAM_B-Msls-1769_JPG.rf.c41b0c57505ec7c681bd3b2989842474.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e7ba72e2-a8ec-4376-a053-d33c1ba0a819___FAM_L-Blight-4781_flipLR_JPG.rf.e8d5f7f1b81f155a9c5212fb49ec1f78.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/7fc7904a-cead-4bd4-bce2-d533037cfd83___FAM_B-Msls-1135_JPG.rf.f5e7c03c199419434a00b137999d8460.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/588792a1-d220-41c4-a7b4-2dd582662ec0___FAM_B-Msls-4181_JPG.rf.d922150b479f08ef474b531f60ddec54.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/312e9cb8-9d37-46eb-bf94-f9323774d41b___FAM_B-Rot-3009_flipLR_JPG.rf.39a8791b749ebc32d82607c1afbba8ac.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/7042c2f6-b859-41ec-8ee0-b058f9e9e906___Mt-N-V_HL-6164_90deg_JPG.rf.721c6d1130b1eedc1648f3d3fcf5e633.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/29586035-b412-4f9e-b3a8-f57b38810f02___Mt-N-V_HL-8921_180deg_JPG.rf.c91bbfd32eea0927ca70eb996998e6ab.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/abf20d6d-258d-4991-bc46-39c8b72e499e___FAM_B-Rot-3445_flipLR_JPG.rf.ffce6cb7d99eec9b92d70e15670f4903.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/d61f8828-71c9-4f3d-85e7-47a33b2fd3fe___Mt-N-V_HL-8906_new30degFlipLR_JPG.rf.8049dfd119ba5ff0a6d4613691a98639.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/366a6137-fac0-4f9c-85e3-afc2da8a350f___FAM_B-Rot-3550_JPG.rf.6fa460195eed0140df40856d6fad40c9.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/65d7b3e2-5835-45fe-ba18-da9f7a01eff0___FAM_B-Rot-0470_flipLR_JPG.rf.231769900a5ea3005756e536b25edb3e.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/aab4c649-9921-407e-9946-cadb00ac95bf___FAM_L-Blight-4592_flipLR_JPG.rf.0d647c6f827ccb4a28efe795bf03fdac.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/c3cb6b4e-0195-4c53-9e56-bda2393a5682___FAM_B-Rot-3169_JPG.rf.0191333aeb94cea031669874761b3810.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/20f4f346-c804-4459-af12-d9e89c35a716___FAM_L-Blight-1426_flipLR_JPG.rf.1b07ad3590865ee364e1d78cee021ab1.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/2908ec8f-e731-4b36-8d87-22076e0bf01d___FAM_B-Rot-3556_flipLR_JPG.rf.ff9a9cdca14436ca9cc09d8afc530bff.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/cda31b07-8938-4108-9c26-6b3cab14bea3___FAM_L-Blight-4782_flipLR_JPG.rf.051d08cfbf25f15918782e781efcf658.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/dd973118-8803-4a54-b62f-82a5a0a47a1b___FAM_B-Rot-3320_flipLR_JPG.rf.cbb3b9660f4a9ba7dc620524e4062d8f.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/342908ce-8cad-40e9-a422-d7744e079292___FAM_B-Msls-0869_JPG.rf.0ffc419294cf9aefd505e50e0e3ec29f.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/c4633d82-335e-4616-9610-9ec96e10ccbb___FAM_L-Blight-1530_JPG.rf.152dd74e2e492c569c5e5e3a183108f0.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f14f2685-988b-4f16-bb93-b6ba0bf511d4___FAM_B-Msls-1107_JPG.rf.1750e028f659ce143fcbc35a3fa5f43e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/Healthy/781d2be9-b340-47ee-a21d-05f34b319e5f___Mt-N-V_HL-6021_new30degFlipLR_JPG.rf.9fa603a21e88e4af1c7df4e063e20019.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d59bea04-30f0-41fe-ab07-e377815816c3___FAM_B-Msls-4018_JPG.rf.fdec97ceb2384de3d3072ce67abdd2ae.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/bfc00633-7fa0-4430-aae3-596e196a0a6a___FAM_B-Rot-3303_JPG.rf.f5bef95f346a22eaa96be16cdf7a0c85.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/0cfdea92-260f-42b2-9db9-c31fee6ec567___Mt-N-V_HL-6119_JPG.rf.1fec67247bf89df941646a1049296814.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/cbb4d713-716e-49a8-82d7-ba2cafa330cb___FAM_B-Rot-0638_JPG.rf.a657c5914e63f29fc83e00b15d592f3b.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d6866b19-3ef9-4989-a4e0-e9b69d6dc5da___FAM_B-Msls-4221_JPG.rf.c0ef82ed2165470269a4da239af423b9.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/2483db02-a7f8-4a09-8bd0-76dfcd130671___Mt-N-V_HL-6111_180deg_JPG.rf.a1464c3beeed0a97156e38249bed44d2.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/e9ffb2b5-89f7-4bdd-9404-1797d9d4bbb3___FAM_B-Rot-0379_JPG.rf.faf066567d94f9ec39b2b1c9acb9de8f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/c4cb351b-6350-48eb-ae21-82cbc0af75db___FAM_L-Blight-3668_JPG.rf.b659372a22f9cf1500f569fc75c17197.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/f984be4f-df55-45c3-be37-87cd371efc52___FAM_B-Msls-0989_flipLR_JPG.rf.959dea104b40a11bd424e0fd1a08311f.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/68318beb-9638-494e-af5f-ef82c30943f2___FAM_B-Rot-0764_flipLR_JPG.rf.c32a90b8f9a2c33827150612e0ced8d1.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/8d9ebabe-3872-4158-a212-71089fd3f285___FAM_L-Blight-0802_JPG.rf.546fa19592b3c6bde6dc4b67f977af4b.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/9efcc427-cf1c-4db8-88de-02251ea43ed5___FAM_L-Blight-1657_JPG.rf.0f47f485eef7b8e5842f801233acf0c6.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/9ae7351b-f18a-4075-b94f-be8795dce75a___FAM_B-Rot-5067_flipLR_JPG.rf.cd4902f0409fe25e2185c00b3013f139.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/fd3c8bea-70d4-4526-8a83-f89c567b65ed___Mt-N-V_HL-6059_270deg_JPG.rf.a9d554aabaecf4f1a8d2f8157c080f84.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/914632e9-3cfb-4879-bafc-9e66849706d8___FAM_B-Rot-0443_flipLR_JPG.rf.cb215c84b6005a6a43671ada5e13cbff.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/13172b3a-e110-4928-b396-04db23cf85c6___Mt-N-V_HL-8924_180deg_JPG.rf.26e71fe83ff5ad678fbbee8ad6776ea4.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/04238d4c-cdf8-4161-8946-4c8608c67c50___FAM_L-Blight-3750_flipLR_JPG.rf.9e97ba2a206b3e42da45b09c1b24347b.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/d61d11c6-030a-400c-b846-41f1e20a8628___FAM_L-Blight-4920_JPG.rf.d1fb9aaebe1992a4ead45260f3b3bca2.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/85c128f1-a36e-4345-835d-1668fe2d7467___Mt-N-V_HL-9018_270deg_JPG.rf.06248263ac1ee845c0dcd5b84226ed79.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/c0f3b55f-8078-4e91-aba7-9a187eec61d0___Mt-N-V_HL-8987_180deg_JPG.rf.20e8774247ae6d9a10372ca8a57e3b20.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/916a177a-421c-4db0-9cff-22583bf4fbf7___FAM_B-Rot-3224_JPG.rf.ce3de5098aaa8b7de28813e2136de9c1.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/0ca59865-f0d2-4863-b4d1-a6690de53a5a___Mt-N-V_HL-6025_90deg_JPG.rf.89a41bc0f89219cbab4bb7d026a4a67e.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/3d48745c-6fd1-49d9-877d-a18d84a20faa___FAM_B-Msls-3994_JPG.rf.05cf5eb80ede163689035c035382c107.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/7b4de55e-c967-42b1-97a1-b60363dcb84a___FAM_B-Rot-3190_JPG.rf.1fe47330e49d19576aca1ff94e783bfd.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/c6db6ee7-c4a0-4831-987c-a90a893d4b16___FAM_B-Msls-4114_flipLR_JPG.rf.d634e2a30e6511e817e3cea4742a6966.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/6b11a8e2-a729-4f80-9836-e90402c0b47f___Mt-N-V_HL-6062_new30degFlipLR_JPG.rf.f420930881b1203a66ee1901738ab4a7.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/8fc498ea-cad4-48cd-9fea-af07f803a63b___Mt-N-V_HL-6198_270deg_JPG.rf.853fc3b849bb7710e52d96a9b6c6af55.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/4b266fb8-a762-4073-a9e2-25a3861115c4___Mt-N-V_HL-6152_new30degFlipLR_JPG.rf.fe321e9b2d792140860240d8a0a0978c.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/5328f9e6-5cd8-45de-99b6-539913d389d0___FAM_B-Msls-4003_flipLR_JPG.rf.7ce5c4055e4165fd02adce502d3ba879.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/2632746e-bfbd-4e25-bad1-16e66e6bedfb___FAM_L-Blight-1381_flipLR_JPG.rf.d4235c8a165522bf5a5e92f57b0368b3.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/3fec6e37-1880-4c71-8b54-617ba9209270___FAM_B-Rot-0394_JPG.rf.70c4f587c90501cb631ca670a9203682.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/58a7a680-1399-408a-be93-f2d7ee89adb0___FAM_B-Msls-3986_flipLR_JPG.rf.c16a6ef74112376bfea8f3ce34ebb959.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/eefd6021-3784-40a2-b0e4-43cc3c2dccc9___FAM_B-Rot-5025_flipLR_JPG.rf.fab83a970c7013ec41a24be61def0b7f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/ecebf069-eef3-43b4-9385-6fc69089003b___FAM_B-Msls-1020_JPG.rf.fbbf6f23b429eebcf73e331fcd02e160.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/a806930f-9bee-4c5b-b354-bbfb2b633790___FAM_L-Blight-3666_JPG.rf.a659483ce69b03400836b10acf94d9ac.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/e4dc54f7-46a2-47d4-889c-477883df2767___Mt-N-V_HL-9079_90deg_JPG.rf.0492c09b212b6fea5e0622c16cfbdfca.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/8fd792b0-1686-4ff1-bf38-a43beaae157b___FAM_L-Blight-1475_flipLR_JPG.rf.722f443dfc1cb48e1dda170178a6481a.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/9dcbfa01-f415-4792-87d8-d790d771e272___Mt-N-V_HL-8943_90deg_JPG.rf.b96408aa4a57f0436c9ce29bb7b5283a.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/de2d98eb-2161-4bf2-9a0b-b8ca4b99667b___FAM_B-Msls-1793_JPG.rf.cfe975a2053a555e101c44033e5217ec.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/96642ae2-81d8-4b4e-bda8-ac2c221253e9___FAM_B-Msls-1229_JPG.rf.b6c783b13a8307cc7a4cfa0dba18a09f.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/b3b40eba-e9a9-436b-9fd4-8d2dbed44fad___FAM_B-Msls-4309_JPG.rf.c2fb4eb9a3c7f6d5f3f09382cf45da9c.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f984be4f-df55-45c3-be37-87cd371efc52___FAM_B-Msls-0989_JPG.rf.846b3282565d5c72ee58b4d9048f6ce5.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/42d4646d-f709-4c28-a231-9fd65252ca7a___FAM_B-Msls-4179_flipLR_JPG.rf.4aefba70f608b240ce2184e1ab0a2f05.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/4b472308-dde6-41b2-943e-707eb5b4b050___Mt-N-V_HL-8942_180deg_JPG.rf.238f07f55637ec9d2ef3e4172233c646.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/636b8472-ce10-4889-a68f-c71d407768e6___FAM_B-Rot-3573_flipLR_JPG.rf.38412778d82a0e79ac8a726ac714eb6d.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/74f33f39-7265-4eb9-878a-74a3e1f56520___FAM_B-Rot-3081_flipLR_JPG.rf.cf9152cdafa5d692a5dace46086d81ca.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/8179c42d-d99e-4b17-be8d-fb51cda087a4___Mt-N-V_HL-8920_180deg_JPG.rf.ad77b877eeb7dacef72d73ff3e0a0742.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/50c483b5-9101-4190-86a0-c34938b194eb___FAM_B-Msls-3975_flipLR_JPG.rf.b4e8c63e5d06968fa4c5b66b415e83de.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/61cfe32d-d9cd-4ee4-a8db-5da174570897___FAM_B-Msls-4074_flipLR_JPG.rf.73d0f2d4b2a36591ce905d8e89eb0450.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/9142e7d3-183b-4c3f-a255-5fff2e6c208a___FAM_B-Rot-0382_flipLR_JPG.rf.304fd807e0dde841f11a57e393820790.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/698a1cd5-2ad0-4a76-bb73-65918083df56___Mt-N-V_HL-6160_270deg_JPG.rf.3fa8838d2bc9a8ca107fc92e0bea68f5.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/605f6929-3bb5-419c-8bee-eccc39128245___Mt-N-V_HL-9059_JPG.rf.89a947f1e648b5fbb61bceb03ef540ee.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/51cc008a-87e2-4a1f-8656-afa1a9c20d0d___FAM_L-Blight-1659_JPG.rf.f08722e2f62f7590bc3c87aefebad525.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/e8187940-f038-4d66-91d6-ba487eb2824f___FAM_B-Msls-3841_flipLR_JPG.rf.5142d61a8ba9c6d8fcb52e32c4aff598.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/8e6afe37-0b36-4470-bb3a-bf3bf96475d4___FAM_B-Rot-3521_JPG.rf.e5a9bf0779e280049f1670eaa4f03fef.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/ed597021-7eeb-4a4f-9328-c99f7c21e9f0___FAM_B-Rot-3426_flipLR_JPG.rf.3c50b19b3f6459f7caafb7927a38f4d7.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/833133ee-29b2-4336-a371-4fe2ef4d7bbb___FAM_B-Rot-3376_JPG.rf.09dfa58b0f1980ff5f9eb5b5d03327fe.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/2588912e-39a8-40d7-a22c-a4cfdd4d09f5___FAM_B-Rot-3388_flipLR_JPG.rf.9a4784f126fe213182465363fc47fb69.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/3cbdecf2-1139-457e-ae80-12a504806b78___FAM_B-Rot-3294_JPG.rf.2d257fbd4f81b7f0c5c0bf4e0a7e9910.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/784fb0b2-fbc1-4258-985e-0d3e74b87bb1___FAM_L-Blight-1521_JPG.rf.11324c5695f289f85b7709711bbb61f7.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/85c128f1-a36e-4345-835d-1668fe2d7467___Mt-N-V_HL-9018_JPG.rf.9f86c240c3b765be0b3d3ce6cfd294c2.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/ad5d99ba-4dc2-49d5-9dcf-c6cc6c2833ea___FAM_B-Rot-3413_flipLR_JPG.rf.f98608c2d02511676c8b9f3b8fc308d4.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/a5dd5b24-ff0f-4d4b-b269-68873c10b1fd___FAM_L-Blight-4863_JPG.rf.c64ef37db024e7501f415ea5c5e81c7d.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/739532f1-7775-4d7c-b63e-001e7d9df127___FAM_B-Msls-4297_JPG.rf.ab8d7d70964d7bb1146f87d513757b9b.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/35d01fef-46ec-4a5e-ba92-f2a6c0485fda___FAM_L-Blight-1625_JPG.rf.38048a22cb3446c19e1f6f8a06e5d638.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/55685d56-48af-4d1e-9fb1-f4f1c46bdd61___Mt-N-V_HL-9052_new30degFlipLR_JPG.rf.957b411f8dc56585acd2a9f9676eb0fe.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/3072a8cf-182b-49c4-add6-e51981a12b1f___FAM_B-Rot-3384_JPG.rf.08141d1f5a41217c5208eafdfa496f9f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/a5f23bc2-240d-4db0-8998-43a2cf2a0752___Mt-N-V_HL-6166_new30degFlipLR_JPG.rf.e569019d5a8fb75acf0fa42a78aa40c2.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/be30491b-6cfd-4ce3-8d62-482fc8496b55___FAM_B-Msls-3913_JPG.rf.51b26918c4bcfaf85affc77dea7abcde.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/58ae8c77-be8d-4d37-a521-cca064e464de___FAM_B-Rot-3058_JPG.rf.dce25c2a9f60ddee87c8a0216ff6963e.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Healthy/cad08b01-b03c-4bee-a786-a6118ec09c37___Mt-N-V_HL-6081_90deg_JPG.rf.35e0609c8928de838f7246de6cff15e2.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/3288cfd7-1989-4154-89ba-d20eba66a9d5___FAM_B-Msls-4004_flipLR_JPG.rf.2c5a90c70e207e0f7fee2680473e18b2.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/8c02d3db-062d-433e-b76c-b1ab7d92f6a9___FAM_B-Msls-4360_JPG.rf.9f9a270f2c044454cb0e0fe331d680a2.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/58130ddc-0d95-4e13-945d-54de9ef50fb9___FAM_B-Rot-3019_JPG.rf.05f3b8fd966c73e5c65eccb3a99ab4fc.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/33f8d1cd-0773-4a0c-a82d-ec43072cabef___FAM_B-Msls-0876_JPG.rf.9a5b7fe3f133f051c154a1fe4ec3c00e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/f13208de-4dd0-4e5d-916d-1ffd7548927a___FAM_B-Msls-4246_JPG.rf.bbabb80ad273cab8384c7cb7db837702.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/822016d4-dd11-4aa1-9cc0-5546c38d20e2___FAM_L-Blight-4507_flipLR_JPG.rf.bccf363d50026c59ec0f4306d2163267.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/c1a903d5-1f13-4206-bbc7-4e775e5b9334___FAM_B-Rot-5107_flipLR_JPG.rf.1dd8df82f327829456f225fd01c348e8.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/30d1cb77-b59b-4aa9-a5b1-45c22fe35304___FAM_L-Blight-4613_JPG.rf.56c672e698af05fefb8405644a747fa5.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/914468c9-33f4-4da4-8eb2-23ab4225c3f5___FAM_L-Blight-4973_JPG.rf.1bf01e6de40e326863040980464040e9.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/376ea203-8e4c-4eb7-8c83-64809091ba4d___FAM_B-Msls-3808_flipLR_JPG.rf.6f40959fb631af1bbb9c28c3619e4b92.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/fd09dd32-0978-49d8-b1d3-77ddd59f2e92___FAM_L-Blight-1547_JPG.rf.6d9a44068706047675694498db91ba60.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/f429e685-fc81-40a9-827f-30a259a9387d___Mt-N-V_HL-6183_JPG.rf.db2441eda8726f7502db1f38b9b49799.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/fe54a9e2-461a-457b-a391-f6e3cc99605c___Mt-N-V_HL-9093_90deg_JPG.rf.601b07f4f438603984e04d66bf427168.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/ad364b4a-8e64-4e9a-9e9e-9e535774a9d1___FAM_B-Rot-3064_flipLR_JPG.rf.25f1136bcb0a764af927c7dfc24506b1.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/ff973b3a-16ac-4c46-8383-bbcb3582ac16___FAM_B-Msls-3826_JPG.rf.cccabc599759c95ffc3df73ad99e0e50.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/375d0a8d-4722-41c2-afd1-1ae96eff47b1___FAM_B-Msls-1360_JPG.rf.0e78dae83d84e3a435f7bf98abcf7035.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/039b45b1-015d-4f76-b393-140903468476___FAM_L-Blight-3713_flipLR_JPG.rf.b23fefcaef0378aeaa3faf4e72f49766.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/1c46292e-7ee0-410a-ac41-65b5d0d3a6f4___FAM_B-Msls-0866_JPG.rf.c970be8b5ab7912e281480f49b88b975.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/c03ffb41-c3a8-437f-9ee4-023d2d795500___Mt-N-V_HL-6212_JPG.rf.583a847a346bb04fefec917af01b5e68.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/8436510b-4989-4f31-bd77-0e4583db26c3___FAM_L-Blight-1685_JPG.rf.cd63f304f33e815afff5c9828194b5c6.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e93f37ed-7dfd-401f-a470-0f932fecdd75___FAM_L-Blight-3637_JPG.rf.e18fb4da048ce1d09f81e94dd45c5d38.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/3779f089-e4c0-4818-9248-e4dab781d153___FAM_L-Blight-1460_JPG.rf.3641180bdb868c748a137ab3fb46eeaf.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/a1469efa-21bd-4e90-9555-4740382de7ee___FAM_L-Blight-4810_flipLR_JPG.rf.52ecea1db3c77daf13435e7f95ce7ce7.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7b207646-4410-4775-9eb3-64fe5bdd769b___FAM_B-Rot-3262_JPG.rf.cab59ed9c3248e019ddfa83c8e5adfa3.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/30e9a1c8-35be-4d02-8a19-661804b201cd___FAM_L-Blight-3665_flipLR_JPG.rf.fa740348ccb21a235f0101deee6e0185.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/c12f4529-bda3-4091-964a-e47d6d1dd2a0___FAM_L-Blight-1362_flipLR_JPG.rf.125a2ca3b71016037219532a3e8bd85b.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/66b4364e-f8c7-4358-96e4-1d8012830b40___Mt-N-V_HL-6087_180deg_JPG.rf.f926f51128bd3cce1e0b306d788af37d.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e356db22-d99d-4b79-ba8b-3dcf2379a73d___FAM_L-Blight-0780_JPG.rf.67db36c1024712f459c999fe02dad8da.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/8bd312c9-5a9c-4ac7-ae60-cbc2600a23aa___Mt-N-V_HL-6128_JPG.rf.c82b258b55cbf3fc5e01143b5df48184.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/e819b6eb-4b0d-4dee-bd8b-e0d2fcc3ee0e___FAM_B-Msls-4330_flipLR_JPG.rf.cfc3d33022ccba79acd960633fb73244.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/10ee05f6-5440-4b66-9979-2a5491d9ebaa___FAM_L-Blight-1644_flipLR_JPG.rf.7c849bc22b610d9a857a55f2aa2a4f41.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/89265561-e2ab-4c9b-a649-909f2cbf5d01___FAM_B-Msls-4219_JPG.rf.4abbf3d9b92b076feba23ac95647c834.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/315c24e9-0f5a-4546-a2ce-4c878108e27d___FAM_B-Rot-3065_flipLR_JPG.rf.078bc07909636ee1b2e2f748d1fa4c2b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/509b9b28-8ecf-4713-a3b0-8b741212ab63___Mt-N-V_HL-8960_JPG.rf.c59d36985ada0033eddf7244717e6c67.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/04bd87b8-f596-4ccc-a9c9-6af129535edc___FAM_B-Rot-0578_JPG.rf.973846f26bd84bae1737c758fbbc854f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/e0046f15-bb8d-412d-a1f9-8daecfd88cbb___FAM_B-Msls-1812_JPG.rf.32d4b72e7f1ac706bd77ee6fcb5a3756.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a9d80c69-bf2b-44fa-81b2-3fb0acb7bae8___FAM_B-Rot-3213_flipLR_JPG.rf.d42cd0eb5df791da224d974f6363395c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6b24da21-48f2-42c9-a437-3efb79189bcf___FAM_L-Blight-4569_JPG.rf.5750550967a9af16eb5a5f61f73633b3.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/632553f4-7a29-4724-88ff-fbdbfbbc8168___Mt-N-V_HL-6069_JPG.rf.56f1db233c3abb1a149e020dd8066e96.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/154dc4f7-71fb-45fe-ab17-1d96c0ac5940___FAM_B-Msls-0905_JPG.rf.127fb9f603a16b9fe62ab3a8e8df1abc.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/2632746e-bfbd-4e25-bad1-16e66e6bedfb___FAM_L-Blight-1381_JPG.rf.f1ba3960284fd397e73446a2f5db162f.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/test/Healthy/ceb17d89-9a96-4b3b-8fa5-5d4b9e442040___Mt-N-V_HL-8904_new30degFlipLR_JPG.rf.798c3db57e63f1492283f17a60bffd02.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/caa24bc6-c55d-4730-856f-a397108a7887___FAM_L-Blight-4756_JPG.rf.7fabee60b225ee60cd1cec39c143aeca.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/c05f4201-5ab9-4bbd-b19e-c36515b7b3a9___Mt-N-V_HL-6134_270deg_JPG.rf.0eeeb321cc0b46c49f0e2555b0a759a3.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/e4bedd05-5a16-4e64-8645-270831e82db0___FAM_B-Msls-0885_JPG.rf.21ec3cd1c113f5424d622519e1ab4518.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/4f4e7ebe-e01c-4053-a5e3-09bda9411e7c___FAM_B-Msls-0926_JPG.rf.b0b4cd60b3a45b2a4d9f7a05113f53b1.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/c4d8a014-c573-41fe-afb0-e4b1fb96d62a___FAM_B-Rot-0673_JPG.rf.09f693d93b3e0bde425a3da34fdcb363.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d9c89aa2-f97c-495a-a813-f7e12c5f98ad___FAM_B-Msls-4416_flipLR_JPG.rf.3ab14c6f6374bad045eeefb6a734c989.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/57dd87f8-d86b-44d5-9fe4-fa809e983834___FAM_L-Blight-1684_flipLR_JPG.rf.78487a3e712d08c67b81c15740d634d7.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/test/Healthy/d7523938-e65a-469b-bf29-656e05bfde99___Mt-N-V_HL-9046_new30degFlipLR_JPG.rf.7b69794674d560302e49b2d03fe07f80.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/436b24e0-651a-4e5c-81a2-a1ad5f0157c5___FAM_L-Blight-3728_JPG.rf.fe3eb1263d9616e30eb1a1cf7d861bb4.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/ee4bbe95-5ec0-4c54-897b-5351c3a9af2f___FAM_L-Blight-4946_JPG.rf.64b5841e751c0f7e0aab4178c509d6e5.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/4b91056f-d3f6-4bdc-9387-7f8458993878___FAM_B-Rot-0757_flipLR_JPG.rf.52038175b9719f2b199422302b296c5b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/9b842706-f8e6-4092-850d-0a7feb068b4c___FAM_B-Rot-3535_JPG.rf.9620cb5df47d450ea9de4803a66a25d8.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/5d261e2e-5541-4b94-b3d4-bce65bd7e12d___FAM_L-Blight-1679_JPG.rf.0f3abbf6d059e8037986470026913ea4.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/30cf68e1-9bef-4452-8a2c-222b9870c610___FAM_B-Msls-1031_flipLR_JPG.rf.7959a6b468ae632aa6733a9ece750432.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/ff84cf23-26da-4bb3-ae1f-65a71f6bbfa9___FAM_B-Msls-4235_flipLR_JPG.rf.42959135e50541bd1fbe0cdde3cc5341.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/734e19d5-f306-48e5-b477-dd1e59bd468b___FAM_B-Rot-5026_JPG.rf.2e27e9772169a598788feab5cc759c30.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/64e0f03c-56e7-409e-8e0c-77d3e4bbb7ee___FAM_B-Rot-5064_JPG.rf.196d4437be5d233d229742b7e9cb4e9d.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/25ff50ce-dfe4-44b9-87cb-172273932046___FAM_B-Msls-4306_JPG.rf.d254e26901c2aa9b7bfd837b0995994d.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/27359eed-7a85-47ff-b9e8-923a8db20169___Mt-N-V_HL-6083_180deg_JPG.rf.19558e37c2d5d32077755836b7bf3ffd.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/b7528888-1bc3-4451-8114-2ea432c9184b___FAM_B-Msls-1131_JPG.rf.15364c21ced7e441ab88f8bdec25f479.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/a490e785-a72f-4971-86e0-145b33ed8e13___FAM_L-Blight-1566_JPG.rf.c5fdbdd2278a195ee2b8e0878b30e2b8.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/5906f54d-44a1-468e-8658-779200186cab___FAM_L-Blight-4551_flipLR_JPG.rf.c9274530012c2e390ec5f193a3ea250b.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d7b0a0ed-147a-417a-aa30-7514bb8a05e3___FAM_B-Msls-0992_flipLR_JPG.rf.7d00d975da12086b8dab416e2d6c1a8d.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/255a469a-6adc-43a7-8567-09cb553ba336___FAM_B-Msls-4293_flipLR_JPG.rf.e2ec7e72695c9939d0921dab27408f04.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/61d026f1-22fc-4aa1-b102-7d438b9bcab0___FAM_L-Blight-1699_JPG.rf.4814239914d757bf5553acddb2f44e3b.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/755e9018-f32f-4cc6-8e79-7816c2667cfc___FAM_L-Blight-4744_flipLR_JPG.rf.da43197da82f279ca2aae9ff65b273ae.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/83ce53fb-8ca6-4bf3-a07b-f0f3ea4ed16a___FAM_B-Rot-0663_flipLR_JPG.rf.4e0c5d268ed32df9609cec96bccf201b.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/3f82a8c0-b79d-48a1-971e-8ae69f34dc0e___FAM_B-Rot-3012_flipLR_JPG.rf.578ea6341b9d8dd22a53651e2811e265.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/8bd312c9-5a9c-4ac7-ae60-cbc2600a23aa___Mt-N-V_HL-6128_90deg_JPG.rf.32ef66d6bdadd0828bb5e5f3c55ac863.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/a7ec5e11-7c67-4802-bb69-9d27c81457c7___FAM_B-Msls-1308_flipLR_JPG.rf.8f55fff15b47255b9aebc715ab1317ac.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/6859994c-de46-4b2a-9efd-9ae52f56f1c7___FAM_B-Msls-0972_JPG.rf.19594f4e02227e3b0b49cee25ce0b99f.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/bea3af4a-8c33-4695-a59c-5c248f7bb0c2___FAM_B-Msls-4068_flipLR_JPG.rf.ab73a9ef362836b3b4fd7260e9891cc6.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/39afc0c1-dcbe-4f0a-94ad-68386b478eb0___FAM_B-Msls-1833_flipLR_JPG.rf.d6324509112df2a504a11a554f9b178a.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/17bbe5a7-4475-407f-9ab4-05145197acdb___FAM_B-Msls-4414_JPG.rf.8cc663abcf9c3181d06dd7a20d625ffd.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/fcbe9279-dc29-466e-9109-247a4ecd6669___FAM_B-Msls-4230_flipLR_JPG.rf.b72e037dd979056687af7df035ee3655.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/94bc3a84-42de-4296-acde-f3d85c9f1514___FAM_L-Blight-1367_flipLR_JPG.rf.7486a55200dd9ba7717748fc3943fc2b.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/0e49ddc9-b969-46e6-af95-8d21dfac22ec___Mt-N-V_HL-9088_180deg_JPG.rf.83fe1a3a0d84a0f3ea1c8c29eeb41252.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/47274876-8fe2-4ad8-8e5d-08e3b96ac5d0___FAM_B-Msls-1341_flipLR_JPG.rf.0a55df4925f11ea43e8d657adb6b5799.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a6e19d46-c344-44c6-b6dd-dde257d23279___FAM_B-Rot-3447_flipLR_JPG.rf.381587cf5e39ac3d98e3b427110a22fd.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/515937e8-f329-406e-8d77-c9ddba3e399b___Mt-N-V_HL-9098_new30degFlipLR_JPG.rf.bb1c58af398d284356c6db0d6e0c01e4.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/a47c4d69-8888-45dd-93bf-8f3421960604___Mt-N-V_HL-9082_180deg_JPG.rf.6fbe7ac4bf6f471a46107661f9badd93.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/d3bc40cd-beca-449a-9ec3-f50981efe749___FAM_B-Rot-0702_JPG.rf.07365f155c9a4f5a36ec49b2d328df18.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/d4d89134-8ba7-4070-9dbe-4fc2752bbb8b___FAM_L-Blight-0799_flipLR_JPG.rf.7bc58a9d552c1d0b50911c78751654cc.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/87c9d8e2-3009-4e40-9db4-8fe35ab76599___Mt-N-V_HL-6058_270deg_JPG.rf.1c458abc2da96f5e93247eb1e70c66f3.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/451440ff-d64e-4b1c-b7fd-2d773d87ccea___FAM_B-Msls-0990_flipLR_JPG.rf.b6d273ee69c4e1c3d169e693c57adadc.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/Healthy/daf0e2e3-1d2b-4fcf-9dba-1ffa7605766e___Mt-N-V_HL-6210_180deg_JPG.rf.4c17804ef39314845a27c5b4d7899107.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/f681ecc4-ed9e-459f-b192-75c3060fac2a___FAM_L-Blight-4986_JPG.rf.353b5d82d01adb8bd11369198d414fe9.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/755e9018-f32f-4cc6-8e79-7816c2667cfc___FAM_L-Blight-4744_JPG.rf.4abf909c1ccc7c8d2de9fd43e40ea32e.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/92fbe3df-dc85-4e06-8109-3a14f5109b29___Mt-N-V_HL-6173_180deg_JPG.rf.77e2b51f0d4e5c057171cf5ce6942e2b.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/ac051205-5c7e-4aa4-b2bd-393272c807cd___FAM_B-Rot-0676_flipLR_JPG.rf.58ecc3d7fbdb20dff0a1b973ffa79c4c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/51e79c35-cbb4-45ff-8d04-0720f392f36c___FAM_L-Blight-1425_JPG.rf.93c4450cf6822b8f8444449f3086f9cc.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/5008dd5a-42f8-4df5-820a-c46d8532895a___Mt-N-V_HL-9015_new30degFlipLR_JPG.rf.6e0d2d9f9356a2ddff89bac273d37caf.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/ac6f22f2-1bdf-4bb3-8710-dd964a9f343a___Mt-N-V_HL-8913_90deg_JPG.rf.cda840c7f15017264af899401037d401.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/dc153453-87fc-4b8e-a9f1-40acdc86b70b___FAM_B-Rot-3082_JPG.rf.1671477ca1cd8dceb6458f1c37d1b9cf.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/d65f0f9e-17ba-4c65-844a-e3f71f569af7___Mt-N-V_HL-9031_new30degFlipLR_JPG.rf.e20a053cb7486e0c9a17a69014ad1e26.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/f36d42d8-4746-4cbf-9346-5d0b39ac976b___FAM_L-Blight-4940_JPG.rf.627d628395a7cd8ca40e120cfcb34f84.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7e73eb9f-9480-439e-a336-aa75a338f0de___FAM_B-Rot-3094_flipLR_JPG.rf.881d813653ada1fda6451291014fa157.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/4283b47c-5447-43da-8c03-fc444d8e9555___FAM_B-Msls-4069_flipLR_JPG.rf.61c21fd973e2d3e6ea4b6e50b9f546f1.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/f23737c8-26a7-4b16-b25b-85ba58c4a986___FAM_B-Rot-0598_JPG.rf.55c1132260dd8365bd53f38040bd8cdd.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/39979d2b-4083-4db6-a7a1-7a539fdcc1da___FAM_L-Blight-3756_flipLR_JPG.rf.7bcfc2c7ad256423a7e22601ec9138bb.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/7a8d7a84-30d1-4c95-9f97-4af16f9c96fe___FAM_L-Blight-4898_flipLR_JPG.rf.d4a50956a9bddeb4b82389e4efbf09d3.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/a2a42f89-81dc-400d-adef-ef2bc30860b7___FAM_L-Blight-4642_flipLR_JPG.rf.d3825904f2b8be637cdafb60d3ac2a5c.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/80a4fbe3-a0ee-4dc2-ada9-18f988fa3dcf___FAM_B-Msls-3866_flipLR_JPG.rf.49e96316aebbe7cc3a739904c3273d2c.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/d0c5c4a8-a327-483e-8f28-9433185063ff___FAM_L-Blight-4698_flipLR_JPG.rf.4699032325b095d9b24974e197daad50.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/450bcad9-9b25-43b8-b2d9-70991681bcfb___FAM_L-Blight-0788_JPG.rf.7c763459c75d3b83fa4a200bbc55a6c9.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/fce60e82-c31e-4040-ba92-8dde8410e93f___Mt-N-V_HL-8991_new30degFlipLR_JPG.rf.f13e7a4c343c3170c9a0de23c3d3365a.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/2e37edec-4bbc-4fe1-bf5c-4cfee149adb5___FAM_L-Blight-0778_JPG.rf.11c91dc9146c11fd28664164ae4250ad.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/40f8f9da-fb45-4cde-b969-3ef1fdf8e713___FAM_B-Rot-3097_JPG.rf.c0749c276a876bbcb795e6ed420ed5bb.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/ESCA/1802c259-256f-4c7d-a307-a0635fff458c___FAM_B-Msls-4203_flipLR_JPG.rf.299735747f0f84e2347b915f8b0651b7.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/94ff1dad-4284-4b83-ae37-988cc12c2006___Mt-N-V_HL-8939_new30degFlipLR_JPG.rf.a9c202679ed54e45d26e757dbd5d0bc0.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/77d32e10-b251-48aa-9da4-96332bb3ac78___FAM_B-Rot-0574_flipLR_JPG.rf.753b62d208512a9e7d9ccd44d2b2ddcf.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/b09f9ac9-8817-4ea0-9e92-4ba6ac12ec09___FAM_L-Blight-1639_flipLR_JPG.rf.f9092ea5129aa60a637e1ee65873de62.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/aed46aae-df6a-4707-9597-23c6871ccc2c___FAM_B-Msls-1352_flipLR_JPG.rf.4449be586e7cd2fd97fa94c1b2996087.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/4b7b10cb-99f2-4688-b5c8-b820c3214845___FAM_B-Rot-3489_flipLR_JPG.rf.184c4d4eb9037f6bc36184d2bd299045.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7e73eb9f-9480-439e-a336-aa75a338f0de___FAM_B-Rot-3094_JPG.rf.321a2139b41c75de1e1e64dd91987319.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/d02f2db4-f724-4c32-b186-c63f5a49f7cc___FAM_L-Blight-1593_flipLR_JPG.rf.38ae55b6a1d9b1051415f537d1818499.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/61301d25-39be-49b2-b883-9d41cbc22003___FAM_L-Blight-1569_flipLR_JPG.rf.b8db7756e26dd03e93003b1eb7133e9b.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/2bd2ff11-36dc-43ec-888c-efa38601ef88___Mt-N-V_HL-8907_new30degFlipLR_JPG.rf.b3f1c514fca8053ee800e14fa6b0cd3b.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f8435b35-e46f-4964-ba06-bb49ffd782e1___FAM_B-Msls-0964_flipLR_JPG.rf.89c4aa011653d0f155aca8f00d5c1312.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/1d8f79c9-0fb7-4848-a5f9-6e8ec7f43c90___FAM_L-Blight-1438_JPG.rf.4180cf0dd2c01bea08bb8209e1fdab38.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/50dd2895-09c6-48c4-b4f5-a66c5ffbfc48___FAM_B-Rot-3555_JPG.rf.9552d3c52b5ed2d954ad7b0ee1f9d402.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/4bb7b4c2-5ce8-484c-9983-4a4f296a85f9___FAM_B-Msls-4100_JPG.rf.65056624bd871fb4e37bcdf5b62e098b.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/5763c488-da90-4681-9d43-7ba79174fd44___FAM_B-Rot-0570_JPG.rf.7ef44d9c170d510090eca52bf7460b4f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/d2ac897b-32b9-4717-889b-7a0905a1e9b1___FAM_L-Blight-4837_flipLR_JPG.rf.4e5cbc725a822f4ca65baa2be6b53164.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/ESCA/f9294630-d8f2-41a2-9469-50a771ae91ce___FAM_B-Msls-3947_JPG.rf.424d2767e7499650135731c2b151daad.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/eb11460d-1904-4aab-808c-f0dcaaec697b___FAM_B-Msls-1094_JPG.rf.3fbc67d7bd933a6d3c2375fceaa1baa1.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/8fc498ea-cad4-48cd-9fea-af07f803a63b___Mt-N-V_HL-6198_new30degFlipLR_JPG.rf.1ac3f09f33545755a4add5ac1fa2140f.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/f68b4819-a7d1-4a58-b19d-f13d8884f6be___FAM_B-Msls-1160_JPG.rf.383a8ed6a5d101a0bd2681afeb72884f.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/881ea69c-736d-4ea9-8820-17f37d5ecfd4___FAM_B-Rot-3074_flipLR_JPG.rf.da149573d6c0b799d686b6d456a25e77.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/58a7a680-1399-408a-be93-f2d7ee89adb0___FAM_B-Msls-3986_JPG.rf.b024be228e6f0951c1bc4b77cba4bdb9.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/4c08f1e5-825d-4992-8cb7-0ac1bdf38ae2___FAM_L-Blight-1604_flipLR_JPG.rf.ac9492cc53d79b8c5febb38e808af1fb.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/29a79416-7d6b-45b9-b48e-c40ca10bde21___FAM_B-Rot-0617_JPG.rf.7636516d8496c487bb81b39a9094c569.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/77488f24-bbc5-4c70-b70b-cfa1b5f2c3af___FAM_B-Msls-1104_JPG.rf.4ba592435d8dec8ecb7fbf9a6da1ecb1.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/f2b57b85-6951-4248-b52b-f56e800e9cec___Mt-N-V_HL-9072_JPG.rf.4cd2cb364abf1704b808277961cfa4f9.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/ab6f4e63-41f9-4f2d-8b1b-af27dcbbbdbc___FAM_B-Rot-3505_flipLR_JPG.rf.a938d7b393899b500d9447bb08457c59.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/c173c3eb-ad1b-4e04-965d-4139336683cb___FAM_L-Blight-1577_JPG.rf.7fc88df02a85bf3b561708efa6ab79f8.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/2c0330a4-9a3c-4edb-8c52-cf99f94abe9d___FAM_B-Rot-0669_JPG.rf.ff04ac309defca4d94ab6c3daff11be4.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/5feef803-3c0a-4dd9-87dd-7705c42b105c___FAM_B-Rot-0642_JPG.rf.9db8e99f22bcddd2841afa250853e915.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/4effdd16-063e-44c4-9d2a-95246e06ab03___FAM_B-Msls-3821_JPG.rf.1929645ebce1d4347715deba7ffea74e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/1c2b4d6c-dc3d-4913-b98f-2da54c4f6614___FAM_B-Rot-3602_flipLR_JPG.rf.0046c900801449bc2c4e6c513f407f80.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/190ae3d6-39ce-4512-818d-3feef7802d8a___FAM_B-Rot-3179_JPG.rf.f07f487bdbab7f41f7849a4c8e4e4e2f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6bac8771-bc3c-48a6-96f9-f43994aeb832___FAM_L-Blight-3706_flipLR_JPG.rf.3878a63fa7b43a515b5ee6623eb43896.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a7e9a357-5dbd-437a-8e25-b3a2cd0c6ef9___FAM_B-Rot-0662_JPG.rf.d5097324673b31f454927491f12a8516.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/6eea0234-e01c-4da3-a078-baac286f27b3___FAM_L-Blight-1376_JPG.rf.b38b9d630314a280c35caaaa49a1c254.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e23d214d-b3f8-436d-b325-4488509add19___FAM_L-Blight-0775_flipLR_JPG.rf.77487a3765f9fd51b19b2f337747c0c5.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/193708fa-4888-4c3c-8f58-5b0464042c99___Mt-N-V_HL-6202_90deg_JPG.rf.820c50c7243f37eea2f9603beb2f75cd.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/3d85efed-2d4b-4f02-8023-144fa4c4bac5___FAM_L-Blight-1637_flipLR_JPG.rf.380566bf110c7e929d856170af1700a9.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/8bc229a3-e9bd-4691-a50f-d26cda2f06c2___FAM_B-Rot-0326_JPG.rf.ef00d792bce9c1017810377c4a9931d1.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/f98da630-3128-4702-8e92-60cb024305e5___FAM_B-Rot-5082_JPG.rf.50b8fd1e9fcbde6fe3df62057af9e29d.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/f4802e16-2f26-482c-b1e9-000f637678b9___FAM_L-Blight-3791_flipLR_JPG.rf.84f73d99a68c698ac5a67ba9224401bb.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/bcbb4e29-0986-425c-af3a-bb7be3736548___Mt-N-V_HL-6020_new30degFlipLR_JPG.rf.443d71b56b7902e89f2fd18f333b2081.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/34878c07-352a-4f39-bb81-6249f121fe34___FAM_B-Rot-3459_JPG.rf.46f080483f79b223917e2e24a128b370.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/0b37a4c1-65f3-4af6-a73c-d477a7897e1a___FAM_L-Blight-4779_flipLR_JPG.rf.861885be1d1b2c08314fbe88054a13cd.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/f00f7ab3-5f23-4088-90e4-c6dcbb08333b___FAM_B-Rot-0588_JPG.rf.014e6af139c27f55b9749a2acf0c22cf.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/3ff156cc-1dca-4adb-9a14-ea922e0cd9d4___FAM_B-Rot-0745_JPG.rf.a2c0193bbd822b194bc46f97bef600e4.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/b3b92217-f193-44c0-be68-af4e037f62b7___FAM_B-Msls-0991_flipLR_JPG.rf.f4dde6682900cc03150f4c3200193864.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/f5305b02-0f2c-44a4-a572-69a00304687b___FAM_B-Rot-0714_flipLR_JPG.rf.9f8e669123fee9c7ae7942d5f510779c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/7d21b437-76e2-4817-a4fb-f0c7f6cdda12___FAM_L-Blight-4683_flipLR_JPG.rf.d75ba2873c31ea2c2509bc6a2f21eedc.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/98a433ea-a772-4549-8539-fa96e54bfffc___Mt-N-V_HL-6088_JPG.rf.28903d05dc2f5fa6d0acac8fe1d659a6.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/abcc3c2c-22e8-4390-979a-41992db56375___Mt-N-V_HL-9070_90deg_JPG.rf.1579e74d2ac89f9a9370cbe58de943dc.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/241e2629-b1fe-473f-ae10-c48a23f59daf___FAM_L-Blight-4827_flipLR_JPG.rf.003599512da017cfd53d222498f27935.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/ab266d06-4dce-4857-b0b6-6df6905f7323___FAM_L-Blight-4590_JPG.rf.f53d9274dcbf7f58f24c1dd0fd9f272f.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Healthy/29fe6146-b910-437d-991b-9f684c876846___Mt-N-V_HL-8999_270deg_JPG.rf.3e6e0a1f954667fd7c3e6ca3afa17a64.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/5842cfba-3b53-461d-b3e2-0205e19be9b1___FAM_B-Msls-3855_flipLR_JPG.rf.e772a567f8c4d21530012c9ed72d07bb.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/d5c7a5e5-2a4a-4c3c-a01e-e6ed208017a7___FAM_B-Rot-3329_JPG.rf.dacf57ccadf51b52c5525a9b40939634.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/4c6ad9f3-43b4-4d79-b17a-1707e42ddef5___Mt-N-V_HL-8968_180deg_JPG.rf.9986214148936b6df1062596c88fca0e.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/69a50f71-f8ee-4280-ac3e-c1d68e950c2e___Mt-N-V_HL-6165_new30degFlipLR_JPG.rf.6df86787e7874417ce4bd10e055704c0.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/8f2cf5e7-ee7e-4a6e-84d2-5ac4bdb2e33f___Mt-N-V_HL-6099_new30degFlipLR_JPG.rf.fc7ef3f0838785566a510f6ebb320130.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/476e2e2e-eb50-46bb-920e-69cf9a86e7c9___FAM_L-Blight-1674_flipLR_JPG.rf.a43537c087fab13fc974398c609505d8.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/38cc6a0d-cc68-4663-921f-8ed4ba0bd587___FAM_B-Rot-3192_flipLR_JPG.rf.8f996c0627a7084c3a0530cc3b87aa17.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/5735a4b0-0307-4bae-86f5-d02a2988d7f1___FAM_B-Rot-3536_flipLR_JPG.rf.d8dc52e078443972f5d5a42b8869d4f7.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/1180dbb8-4509-4f56-a5f6-15ceac163ff9___Mt-N-V_HL-8928_JPG.rf.64314c3b8de77f0b1f014c81858c5273.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/690624b3-100d-4a73-b824-9b55886cd6fe___FAM_B-Rot-3104_flipLR_JPG.rf.a7bf45b3f0d41b95ff7b2f1286bc5e43.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/ea77b2fd-c62b-43d4-8807-595e5b57d21a___FAM_B-Rot-3228_JPG.rf.318ece05b125d3f143cd00d3063a9660.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/85ded8d7-06b0-4141-b2d5-c8b5d4d770d1___FAM_B-Msls-1350_JPG.rf.e028bb53f7abcb63d5ba98a6d4717db1.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/4782587e-f8b6-4586-95c0-2fef6507c990___Mt-N-V_HL-6209_90deg_JPG.rf.c86067c9e12080d5206f380fd00e1c83.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/38f657c3-2c3d-4fc9-b5d2-64fbbe46ab76___FAM_B-Msls-4194_flipLR_JPG.rf.f888c2e82e19bfcc327c1e4fa3b55927.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/0e599f33-3a12-462e-adc1-b47a0d1fc6d8___Mt-N-V_HL-9126_270deg_JPG.rf.b96b22151f16286f6b81e3b338b24000.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/e17f9151-51a0-417d-a7c6-9ad9a2cce0d9___Mt-N-V_HL-9053_180deg_JPG.rf.44037d4f36b6d8e0a74075a4ac607bef.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/2ba2c978-74a0-4dff-9e0b-80adfec4dedf___FAM_B-Msls-4035_JPG.rf.696538a05b106702efc906207e6c8e9c.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/794d2785-70e5-4fb2-a44b-ceeae69a048f___FAM_B-Rot-5085_JPG.rf.4f625c42de7040ccd80edc04115c3c05.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/4ccb1d95-9211-4042-9237-6da530658378___FAM_B-Msls-0952_JPG.rf.1992cb77b477fe20c0ae2d90a50adfc2.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/b3b40eba-e9a9-436b-9fd4-8d2dbed44fad___FAM_B-Msls-4309_flipLR_JPG.rf.90706b2e0c5bb3c773acc4c52e09b417.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/9d4aab70-faaf-4bef-9b6b-b214ff80f687___Mt-N-V_HL-6154_180deg_JPG.rf.9bcf2391795ba71d523c959e5f24c7ac.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/2bab428e-519b-4e4e-95db-45d88765a486___FAM_L-Blight-4907_JPG.rf.7217dc1d709bf7a6d2840577fddc4caf.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/669dbad1-8739-4271-b53e-ab1453ed763f___FAM_B-Msls-4487_JPG.rf.c159cb5497645c896274216fb508a95e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/f90f64a4-437d-4673-a51f-4c5660999921___Mt-N-V_HL-9066_270deg_JPG.rf.bda90176d5e03badb25ca8219f7780da.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/e2f2b0e6-4f9e-401a-9fd6-2c06f46aea3d___FAM_L-Blight-1474_JPG.rf.02c144974250efea2fd0a280c39a6947.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/b7da3499-648a-482b-8f9c-be7bb48bb53b___FAM_B-Rot-0561_flipLR_JPG.rf.90eeb69673b5084a7e598260cbbf4609.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/7cdad685-1757-4e00-9f39-4c45bf2ad4ec___FAM_B-Msls-1188_JPG.rf.9231e2b98a3c1e24e635d5d6f55f77e5.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/edb0ff9e-80c1-4e03-901d-9549726afdc9___FAM_B-Msls-0875_flipLR_JPG.rf.d73a74a9d2544787784405f329b5d721.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/584e36a1-75df-4581-afce-a14a9aa3cb16___FAM_B-Msls-3890_flipLR_JPG.rf.0d1e482f9a14a5b111b92c1333417501.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/b7c5f700-dfe6-48d7-8c56-a199e6c9fec8___FAM_L-Blight-1730_flipLR_JPG.rf.b68282a3158b9df71e0fb87c348d7b55.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/6b4ec55f-3013-49fd-b08a-6d25c71565a0___Mt-N-V_HL-6153_new30degFlipLR_JPG.rf.24814bf4c71c95c9b8b36cbdddbb02d6.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/6f27cc9b-355f-440a-b1eb-7c45319661b0___FAM_B-Msls-4474_JPG.rf.609957cb3bf6386fe82e5749fd37cce8.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/7ba28c14-c478-4f51-b825-3881068ff1cb___FAM_B-Msls-1771_JPG.rf.e4acd8401f97f1aff5f719c1b69cba05.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/e1f8f855-f894-43c2-9194-a0805488ce97___FAM_B-Msls-1782_JPG.rf.be330282ef72cffed1572beee1251e89.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/04bb8842-a90a-410b-a211-2cfb76735d8b___FAM_B-Msls-4289_JPG.rf.2636078aea1b77c65ee64dc97bfcede7.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/3e3a858c-ef05-44a2-9370-bb8bfe754a28___FAM_B-Rot-0595_flipLR_JPG.rf.2bf399e371a0e0175e5a6fae9cadeaf3.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/65fb7d1a-293a-4580-ab2b-405a1a9dfe1a___FAM_B-Rot-0733_JPG.rf.55bbd234a50bc1d85916633189eb7f73.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/f1e9c5a3-e751-431c-9906-1f6a2cc85824___FAM_B-Rot-5108_JPG.rf.b4285fcaab7f48fa77f211f1cf20f4df.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/eb651328-cf60-4e40-b61d-0a624cdc21aa___FAM_B-Rot-0366_JPG.rf.85c416e9f9739ffcbf812835416736fc.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/06ca4e74-f852-4ee1-8100-2c88eccdf450___FAM_B-Rot-0585_flipLR_JPG.rf.89cbcff651a737bccd3172adb419922e.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/f59890f3-cd03-43ed-a89a-8baa3587b7d9___FAM_L-Blight-0805_JPG.rf.7263d655562c51d78dc4f0ff626f91f3.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/7fe9221e-8ba8-4cb3-98a4-6e786a67ec93___FAM_B-Rot-0406_JPG.rf.eec7908f479b53264d1b759164f45ec0.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/cc8509da-37a1-4bae-9773-a4eace66631a___FAM_L-Blight-1703_flipLR_JPG.rf.f4595a9137fdd38a1c52641df5f1f87a.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/e4aeddb8-e046-4443-ac46-98c816f0eff5___FAM_B-Rot-0338_JPG.rf.581f507854c746730e4d335f4b5ad9ad.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Healthy/508d0cc9-05ef-488a-aa84-1f28073954d4___Mt-N-V_HL-6163_JPG.rf.e0d10e4ee15b979dcaa54a593425b751.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/4ffdc46e-9451-4497-9403-10671dcb4cdc___FAM_L-Blight-3788_JPG.rf.de906af6bd80d34d9baca480d5f34654.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/ca7cf312-1d36-4e41-b29f-b9879b7519f1___Mt-N-V_HL-9100_270deg_JPG.rf.96ba89ae8773076f1f013583e7dca794.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/6a5edc74-e8d4-45f3-b5cf-00d7a841780f___FAM_B-Msls-3924_JPG.rf.ab3bccd15eb0cf862b504bec04b9e894.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/18db578d-ab6c-4469-8e07-01d8c211a91f___Mt-N-V_HL-8983_180deg_JPG.rf.58ab434b67690e1ac25a04025cdfc5aa.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/360196de-4cd9-458b-967f-fc2b955969b1___FAM_L-Blight-3685_flipLR_JPG.rf.ce5c6d7277bd6c235650b02ac08b5f04.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/5aa99110-2021-4c1c-ab61-a8a5201cffb7___FAM_L-Blight-4688_flipLR_JPG.rf.c1d91187bd74e03dab4ecff5d74ea8d4.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/0c0064e9-f2f4-4264-95a2-58e6e795d1a7___FAM_B-Msls-1328_JPG.rf.314177dcff3a2be27e7c60cad2af7dc7.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/ecc20073-b5c5-4d01-a23f-6ae8ef2f381d___FAM_B-Msls-0893_flipLR_JPG.rf.57ca4a5c00dc0bb1bc9c022afecc8e4c.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/9fc3318a-5678-4428-902d-8c9e9e821d24___FAM_L-Blight-0798_JPG.rf.dc030588af25feedd86e925a925330d2.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/25aa33f8-caad-43e7-bc92-ffde674fc641___FAM_B-Msls-1342_flipLR_JPG.rf.103b1bcf80704e41d8b5f39801937f33.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/test/Healthy/0ca59865-f0d2-4863-b4d1-a6690de53a5a___Mt-N-V_HL-6025_180deg_JPG.rf.4757f293fbb4133fb86ce97519c8cb84.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/195d2df2-0618-4683-b7f3-ddb45f30d8e4___FAM_B-Msls-0857_flipLR_JPG.rf.5990fbc83fb7f25ac0f15dd9ccc3fcb0.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/4035c446-454c-4873-9b74-18f7ea951f78___Mt-N-V_HL-9091_270deg_JPG.rf.65478ac6186174660e313e122bff4249.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/87a06463-e4b9-477b-b294-c2eeb59ba485___Mt-N-V_HL-9006_180deg_JPG.rf.f1af1cfde9f55ef637280e62e4149a97.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/21f6f445-c1f9-487e-ab11-be0801a7422a___FAM_L-Blight-4570_flipLR_JPG.rf.cdcdf1e9b5ff0459c6a55f7c942d19be.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/f014c5bf-d06a-42c7-8a51-bdfb38c6a815___FAM_B-Rot-0495_JPG.rf.f3923104275ce7d823f2d6f1281149be.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/cad08b01-b03c-4bee-a786-a6118ec09c37___Mt-N-V_HL-6081_270deg_JPG.rf.f3cf54b5ea4d2e786c55e5a59868d281.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6e943769-4fcc-49c0-9044-1c7c69a239e0___FAM_L-Blight-4992_JPG.rf.f2db8697f9cf8b741eaa693e1618527c.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/9a8bea1b-f6ff-4313-a943-b27b4850761e___FAM_B-Rot-3141_flipLR_JPG.rf.048518cc1c3c7739d5d895abad997a91.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/869e0f89-3cd1-4080-8789-7f13de41afac___Mt-N-V_HL-6144_270deg_JPG.rf.7c30f3093142430eb5ec7b71095a3c71.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/acfa3deb-4d93-4afa-bbfb-94ac8e442545___Mt-N-V_HL-9119_new30degFlipLR_JPG.rf.3297034a6bef06772bc5224dacf1688e.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/4a5a155b-7cb5-4f7e-be10-3a6e1f3d6957___FAM_B-Msls-3978_JPG.rf.478f1c7cf2361a06d2ed76105d641561.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/3fa16c43-e070-4943-8484-450dcfb431e5___FAM_L-Blight-4752_JPG.rf.7d171446c9666491e78d95042a84f25f.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/cc71f055-423d-49ef-98c9-078f9a4ae3c4___FAM_B-Msls-0974_JPG.rf.4223f90de8d51245ae519530ffcc493e.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/c60dbdbb-4ae6-4265-a587-de11c3c13e2d___Mt-N-V_HL-6136_new30degFlipLR_JPG.rf.bf6d7f6ec5273602c4a4e273fbb53f87.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/745ce798-85c3-4fa6-b743-09d3645b3c4d___FAM_B-Msls-4189_flipLR_JPG.rf.47888888384efeec762720d8a0d7a4e6.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/02e135dd-a02e-40a5-a049-4b5fa978445c___FAM_B-Rot-3063_flipLR_JPG.rf.04ca6cfb775f2f41b26304d493250982.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/81adb858-f7b1-4122-a00e-5f2f38581f03___FAM_B-Msls-3911_flipLR_JPG.rf.c2c69fb3e14d1ab318b5a230f028824b.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/4fba1870-10c5-48f2-838e-c78e0fa40f75___FAM_L-Blight-4861_flipLR_JPG.rf.9dd72cffbd16c30e1e5c2cdbfea2a829.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/6fc7a638-e56d-4282-87f0-f9ecbb724ef8___FAM_B-Msls-4196_JPG.rf.7e17ae07a65ee7cd2b15c94f43522b18.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/f0cad73c-3d93-4274-bede-c8045d596a9d___FAM_L-Blight-4730_JPG.rf.5f0976f945fe7608e45dfa6872dab34c.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/test/ESCA/beab1f3f-2d0c-42bf-a2ad-9c8febc02bbc___FAM_B-Msls-3851_flipLR_JPG.rf.dc227177785af4105fbdae185fc78c2a.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/e4ac2a60-ac34-4e1b-b9f3-da8f35a317a9___FAM_B-Msls-0947_flipLR_JPG.rf.b5b0791642e1db129608603ffabf3742.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/dcf0b467-3d86-49b9-991e-00f5b82465c7___Mt-N-V_HL-8935_90deg_JPG.rf.076f0d90abe270b14e21dc1524834882.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6de7714a-0a56-4510-8088-3962b457a4fd___FAM_L-Blight-4580_flipLR_JPG.rf.b373563c15877c93120e6bbd56d174d7.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/f2c0965b-9c08-4e34-98e2-fbf310ae2ef8___Mt-N-V_HL-9038_180deg_JPG.rf.fa9907c36d297c5bdf3eb20556543a9d.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/fc114047-c698-4bfd-89dd-ce3173aaffd5___FAM_B-Rot-5038_JPG.rf.b9d6a1f8942a582ddeaf03e39d97c807.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/9b23bab7-3070-455c-8f4f-81c71092a0e0___FAM_B-Msls-4021_JPG.rf.5bdf04a8c941ecfc357dc09dee918aad.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/47443685-01c7-438d-9001-b9b0ff698606___FAM_B-Msls-4406_flipLR_JPG.rf.ed700d0267fee403449b97f0452750a9.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/8c3e4fd0-4183-4a75-9e29-76851d08379c___Mt-N-V_HL-8965_new30degFlipLR_JPG.rf.823aa96425fe3ea3b50969a7984e2cd3.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/29ffbe00-4f75-496b-8bb5-dc1be1eb73b3___Mt-N-V_HL-8956_180deg_JPG.rf.4c47b980756b710885e31a8153c25a0b.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/f36d42d8-4746-4cbf-9346-5d0b39ac976b___FAM_L-Blight-4940_flipLR_JPG.rf.a44ad72219de46cc6782a5ca42700e88.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Healthy/04991ee7-b17c-420f-90ff-230d4e59361a___Mt-N-V_HL-9055_JPG.rf.6d40c8db02af59976d2f52356c59e6aa.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/02f75392-dbad-4ab8-a35d-d391f9d57113___FAM_B-Rot-3323_JPG.rf.35ca83fee0b72e6514728e965276d28f.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/765ec43d-a790-4470-afc9-ff1ba4eb7214___Mt-N-V_HL-9112_new30degFlipLR_JPG.rf.7e8d6a2b637d5170553dfd6bbd60bb5f.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/c3240bab-3213-4213-9814-744d1e30b67c___FAM_B-Msls-3948_JPG.rf.ae6fe120b0a5e05485f24ae0751d7a57.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/70a7588f-c1df-46c9-83b0-9fee68570f71___FAM_B-Msls-0844_flipLR_JPG.rf.92e168cecbbd62bae2851e2824c61858.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6f573af5-b10a-44b2-8409-93955d36d525___FAM_L-Blight-4867_JPG.rf.9cff24662f6f7500700665ff029c8304.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/f429e685-fc81-40a9-827f-30a259a9387d___Mt-N-V_HL-6183_90deg_JPG.rf.129a1b547085c43ecefa4b7e16827d27.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/bd615424-a586-49e0-b807-ce0989710f84___FAM_B-Msls-4048_flipLR_JPG.rf.c3fffddcbdf15d485242bc6bb4ec7c47.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/f4939e05-692c-4e69-bb5e-deaa15154031___FAM_B-Rot-0466_JPG.rf.d7cccafb012ca5a132a121f774330d8a.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/4a73015b-dbd0-417f-98b3-2016561c9bae___FAM_B-Rot-3577_JPG.rf.82d074ed2483932b07dd5a7a59914a73.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/908d5ac6-7403-4047-aa13-a4c4f83ce1bc___FAM_L-Blight-1619_JPG.rf.84ea38a9c63ab6499f3ef6171091315e.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/34447994-b2d2-4a3e-b23f-8234c197dab9___FAM_B-Msls-4032_flipLR_JPG.rf.7223f64c18eb3c40f0baf4a76f7ba536.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/bd58d0bb-3651-40d3-a5e0-f01ce289a8dc___FAM_B-Msls-3799_flipLR_JPG.rf.30e3374b8f08b16a304a64e0a7f78560.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/e1b13701-cc22-42c3-9afe-98fb8e46c7b4___FAM_B-Rot-0556_JPG.rf.2aa125971a0a4ecac5e70d922bb8ff00.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/de422312-2639-46bf-86f4-e8f81a97f296___FAM_B-Rot-0646_JPG.rf.827666e07d344c99efe2648aa5fbd2ef.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/2c4ddcf7-2ad4-4802-a027-59c1b192d7a2___FAM_B-Msls-1123_JPG.rf.25fd0b1ccb3da1c6af10eb6834c148e7.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/04f22aa8-7ef0-4cce-8708-394e97a328b1___FAM_B-Rot-3391_flipLR_JPG.rf.26a5b46ce5ddd501366b60f5f68e1d1b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/06c943c3-7c61-46ec-a6ce-5c8f0536d2b4___FAM_L-Blight-1459_flipLR_JPG.rf.e219dce30c09ac4e796295524a58164d.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/61301d25-39be-49b2-b883-9d41cbc22003___FAM_L-Blight-1569_JPG.rf.9fd7cae52bd6e15885ee3cdc75884dbf.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/8179c42d-d99e-4b17-be8d-fb51cda087a4___Mt-N-V_HL-8920_JPG.rf.13472050b663779cca7f9cd28f4792ca.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7b4a3140-6a68-43ee-b782-bf51970e6c1d___FAM_B-Rot-3250_flipLR_JPG.rf.74f5e9b4aeb36b4328e872d97333e611.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/865e5fbb-cfb8-47e2-b879-74467379a261___FAM_B-Msls-3896_flipLR_JPG.rf.79ea195fb69b4d9c8786c6009eb3cdf9.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d7b0a0ed-147a-417a-aa30-7514bb8a05e3___FAM_B-Msls-0992_JPG.rf.12a01fe7ccaff6e44d2a5b3d046fd61c.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/94e1829a-d9ce-4638-8c7b-3a67133de4c9___Mt-N-V_HL-6190_JPG.rf.8bd4f308aa7b613b1e351e51959a4f27.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/9ceba66a-d7b0-4ed4-98c3-37d361517a90___Mt-N-V_HL-6147_90deg_JPG.rf.8e4e607fbb666184b1dd0324e85c261d.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/34f0c357-d210-4451-be8c-cf07215268bb___FAM_L-Blight-1478_flipLR_JPG.rf.6780a375224b0115b1b5f45630e70436.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/d36e68e3-09bf-4249-96cc-d806c55bfeed___Mt-N-V_HL-9048_new30degFlipLR_JPG.rf.b0d914ea9c841c37103cf5d861e60642.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/588c485c-ae0f-4db5-9646-9334b06501dd___FAM_L-Blight-4589_JPG.rf.24af993e64a93840e6f259415ff15497.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/65d87861-592e-4bfb-bfa6-67374084a8eb___FAM_B-Msls-1281_flipLR_JPG.rf.8646ea8c718cdd1d53efbfd8373809b5.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/faafa665-4a00-4716-b654-1422fe3fc341___FAM_B-Msls-4295_JPG.rf.e225025dcf1cc36fa34304da64d61fa5.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/8afa390c-ebaa-4297-8e5b-4cdb05b82714___FAM_L-Blight-1690_flipLR_JPG.rf.616d1f406431ed9b38d7b7b5e5b9a441.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/8a0b6e63-15e9-47db-a1b8-37ed43e1b1e0___FAM_B-Msls-1234_JPG.rf.03b4dcea0acd938dc617d0ed7c0f18bd.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/7276406c-b1ce-4c23-af0a-2c1c38e6e1a2___Mt-N-V_HL-9099_270deg_JPG.rf.1cd3b5a0f1bebcf02cbe5e507690a9a9.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6f4c065f-76da-4dd6-ad90-fa5df84af0a2___FAM_L-Blight-1649_JPG.rf.f958a0d6e60e6b8843b532193870ab66.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/8d435543-bb52-4a00-a84a-02404010cb33___Mt-N-V_HL-9061_270deg_JPG.rf.44f0b1c1a4090c7de1aa65b055ca24b5.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/test/ESCA/f7135d8e-e441-419b-aa81-472db0c6af75___FAM_B-Msls-4270_flipLR_JPG.rf.ba5440e3057bb96e30940eafd5fe2e2f.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/b4144fa1-1d0e-4d61-b5c8-dcc57e533c6f___FAM_L-Blight-3734_JPG.rf.0d3f90b2c24dc97bcf49ad6a7bcbe02c.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/9dcbfa01-f415-4792-87d8-d790d771e272___Mt-N-V_HL-8943_270deg_JPG.rf.fb6c58a679b44ea9982d6209ab29d4e6.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7b4de55e-c967-42b1-97a1-b60363dcb84a___FAM_B-Rot-3190_flipLR_JPG.rf.311d284c72e3f66db1deae6be9af58f2.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/a44fb00c-04e5-43d2-9c5c-79ac6b092412___FAM_L-Blight-1492_flipLR_JPG.rf.ccbe921be873e00b5402b191b83d4fa9.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/9fc987e0-a8b8-46c7-bee6-d00986c82399___FAM_B-Msls-1088_JPG.rf.4242d853960d238f71b5f459211042e5.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/f83f01b3-32e6-4723-a440-bebfe2b56637___FAM_B-Msls-4038_flipLR_JPG.rf.03efef54e32338c2940f9460e9908bc8.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/bd7f0429-550b-4e28-95af-98e56b282437___Mt-N-V_HL-6130_180deg_JPG.rf.70298ab607ba2a5f04e842a1784da0ec.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/f2b57b85-6951-4248-b52b-f56e800e9cec___Mt-N-V_HL-9072_270deg_JPG.rf.54dfad66e41dd1f922cc4823462201b3.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/def3b512-19a0-4cec-a258-6526c1da2430___FAM_B-Rot-0644_JPG.rf.482ccac9eac695f416bb95777ec00b5a.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/1bcdb090-ec74-4b88-812e-1d27d99f5a5f___FAM_B-Rot-0325_JPG.rf.50989eb7f54b7b53fed58bf0736b303d.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/81703349-d241-4763-9789-9b5a12786e65___FAM_B-Rot-3377_JPG.rf.b2516aa82675660c651b767070c5ff89.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/19278e7d-ac39-4bd4-a04f-f04014adbd7e___FAM_L-Blight-1486_JPG.rf.4e05746199a12a7f23d62f14c60e06d3.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/6defbeb4-aa90-4660-a319-37c91e1648ef___FAM_L-Blight-4793_JPG.rf.797ad899425d6ae0c5159e476cc4f211.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Black Rot/9d7b70dc-6454-46db-88a5-85cb61c56663___FAM_B-Rot-3095_JPG.rf.2fba24a6a226b4e72b761a4530a5826f.jpg,Black Rot,test,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/30ef1555-5cbf-4516-a2ee-aa2f43343810___Mt-N-V_HL-9120_270deg_JPG.rf.4d805be6746444d9e6d63baf491f9d5a.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/1fa8564c-87f3-421d-aaf8-bfa276a29ab5___FAM_B-Msls-4166_JPG.rf.bcb303b4e46e2e894cc4d3c83ffeac68.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/05ca939c-220f-4ad0-a4be-a1de75a99034___FAM_B-Rot-0613_flipLR_JPG.rf.0aee46c32537ae8be38cb2ecd8d356d2.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/287bbc00-a2c8-4ed1-9459-abc7cde879d6___FAM_B-Msls-1262_flipLR_JPG.rf.b346de3edbedaa61f1e4792632ea712f.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/bd2b90ce-dd82-4819-91ec-4dea2a08f696___FAM_B-Msls-4125_flipLR_JPG.rf.0a8ac2c4044a8fc10105db8ded56600f.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a0fdd802-dc17-4e27-9cff-11b99fa50f9d___FAM_B-Rot-0740_JPG.rf.9f536898452255c7374254621a6de7c4.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/717d1253-4851-4f56-8b74-fee9e2bb006b___FAM_L-Blight-4560_flipLR_JPG.rf.8a5f28b9aa038cd2c3e6b3b1c5822ad8.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/c9ab1e1c-625e-4d4c-8b64-9eee0d34430a___FAM_B-Msls-4453_flipLR_JPG.rf.9fbe3d8daa08b11bab2e366ebfb61bb9.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/0f436459-1783-4ccd-87ec-0e5aff478fbc___FAM_B-Rot-3062_JPG.rf.428d56864d66202ddca6a8534beda51c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/af1eee47-4735-4fe5-b310-e9fce8770288___FAM_B-Msls-1039_JPG.rf.79b3b6c90d5a39a733884a4d958f13a6.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/1e9bde19-59d6-4aa3-988f-dd0478eb53cc___FAM_B-Msls-3864_JPG.rf.be50178ca05bca183266dac48416e8a6.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/43c2e0a8-2007-48cf-9f06-af5a3d651298___FAM_B-Rot-0623_flipLR_JPG.rf.125c04b132ce583856c26c0268ff2764.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/496717b3-b411-4bb8-a5ae-94f881c0f210___FAM_L-Blight-1669_JPG.rf.dd1161e958a71485241df2e0073c3800.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/4d84bb47-ff52-414c-8c1f-21826e25876d___FAM_B-Rot-3371_JPG.rf.b1d855bb50e1cfc90d1ae9d73b170825.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/3cdaf38a-ec74-4e1a-be70-70093d40d0c3___FAM_B-Msls-0911_JPG.rf.86eb151382252dc4ad2455c8978dafcc.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/309e6a97-3736-4546-b77e-8fe5b8945463___FAM_L-Blight-0806_JPG.rf.b5a1ec08e4737407ba29e2417e164a3c.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/7b2c7c27-0773-4a19-a834-f196edbf5217___FAM_L-Blight-0811_flipLR_JPG.rf.51049735781dd282bab7a30feb38861d.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/2493efd4-a8f7-4836-9179-a7a3a28dd554___FAM_B-Msls-4242_flipLR_JPG.rf.d7f8464d74670031601ec5789e7d0029.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/d245c98f-ab63-442a-a37d-172b56a51434___FAM_L-Blight-4937_JPG.rf.5ff199757f3e906ad45a403521bac9ce.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/ESCA/d439819a-7863-48da-aec8-95a8bd45bf99___FAM_B-Msls-1028_flipLR_JPG.rf.b1d2ac17a5fbfe4595bcc517f2d9cae7.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/b53106de-9795-4c49-ab42-6aac4ff9c886___Mt-N-V_HL-6157_new30degFlipLR_JPG.rf.b6bdfb3a74b690fd409c0175345e9b43.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/c26ad9b9-bc59-4cf1-93d3-630fba7ee460___FAM_B-Msls-4187_JPG.rf.bd10af7f7a336e3e76264d9ebc90637c.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/630f9eef-10a2-4f0d-a6d3-dc75e4a5cd74___FAM_B-Rot-5106_JPG.rf.8415a4c1d6264e0500c557cb670f3292.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/bd14c145-fab4-46b2-870f-959036de8777___FAM_B-Msls-3847_JPG.rf.56ed89ecdeba22f9b09ee26bd5e1cf8f.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/b8b61796-7482-4057-996a-af8e54ab9761___FAM_B-Rot-5060_JPG.rf.fe60e1cf93ca886659181873067bdaf6.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/aae5ff25-df76-4516-b5c4-8f9232eaeaed___FAM_L-Blight-4955_flipLR_JPG.rf.e40765e84f2ecfc20e9bc6f9badf74ae.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/b1838f67-2a2d-456a-abba-806efc3ed25f___FAM_B-Rot-0699_JPG.rf.d5c4588402a10688cbe7f7fc26658037.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Healthy/e6073510-a72b-441c-9b8a-a2de063a54a4___Mt-N-V_HL-6093_180deg_JPG.rf.d9ff5fabe6d48acdaf075086b514a271.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/1e094cfe-006b-456f-9d19-151c85e281e3___FAM_B-Msls-4012_JPG.rf.2ad16d7672307cf6b11da2b2f4a60d82.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/test/ESCA/1da61926-6b73-46ee-98e1-01c9317803df___FAM_B-Msls-3824_JPG.rf.780dbf4d44f7e0d6376c7266a345f088.jpg,ESCA,test,1,validation
+/content/Grape-Desease-Classification-1/train/ESCA/324974f4-6058-4cc1-9af3-ceaf3bc96867___FAM_B-Msls-1294_JPG.rf.81a32b56f1d05646c18e684e4169b449.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/5438fe9e-1922-4e2c-8371-993cf0dbb506___FAM_B-Rot-0697_JPG.rf.8c05adc10126f294c687f82113bd9736.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/5407b5fb-baef-4311-8d3a-3eeee4e46115___FAM_B-Rot-0469_flipLR_JPG.rf.fa0d8420a0cfea1fada33575e60b137c.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/40f8f9da-fb45-4cde-b969-3ef1fdf8e713___FAM_B-Rot-3097_flipLR_JPG.rf.415582b920b34051fdd76efbc598334b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/f8f6d1ee-deb5-4b3c-a92e-2583e2d6d590___Mt-N-V_HL-6122_JPG.rf.38c1406a3571aea7c3204f4c88aee5cd.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/a7b2215c-8b70-48ac-8155-89177a4ae26a___FAM_B-Rot-3255_JPG.rf.3338a546a19796d525eebb1bc9cad9cf.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/test/Leaf Blight/7e857a92-2206-4532-8bb1-2c8a248a8fb8___FAM_L-Blight-4829_flipLR_JPG.rf.274e164c795a59d1a6c8b1100dc81abb.jpg,Leaf Blight,test,3,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/48b865b5-e7c6-45f1-994a-b2b1adc2cff5___FAM_B-Rot-3379_JPG.rf.5dd1c7569a116b9d0ffc9345ed2daf31.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/6fc1d60e-6a35-4669-a0bb-d4d12e4e504b___FAM_B-Rot-3194_flipLR_JPG.rf.22a8f1e1a023f43bc432536e38e6ba6b.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/11b1f91d-8b25-4154-bd9a-f76e4f87c80a___FAM_B-Rot-3254_JPG.rf.1294190d90ec0984c1b144c173f0bd78.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Healthy/5a165993-9c98-476f-a818-0145dd33f18e___Mt-N-V_HL-8932_270deg_JPG.rf.31936d89bdb69df14987f24f455b1b39.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/7bfea759-0758-49c1-80e5-9e2a234f6e85___FAM_B-Rot-3424_JPG.rf.8d724094b55834b0f9b612fc56f71312.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Healthy/c60dbdbb-4ae6-4265-a587-de11c3c13e2d___Mt-N-V_HL-6136_90deg_JPG.rf.951f5d7e5f57c711c24886fde68d3ec6.jpg,Healthy,validation,2,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/242bf7e3-c469-4372-8959-8011e3fe0d7e___FAM_L-Blight-5003_flipLR_JPG.rf.5165528fe92ca933ad961961c9080e44.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/309ef2cf-0aec-4b91-bf93-7002b1fc8d96___FAM_L-Blight-1559_JPG.rf.d2d292f01466667ad93d4e6f717c49d3.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/bca43508-6643-40ec-bf51-01c1a5de3e56___FAM_B-Rot-3608_flipLR_JPG.rf.c4b3233e0586aeaf096d5cdb6fae82f5.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/bd557bf9-4d69-48af-87ff-5c53c2ab6f68___FAM_B-Rot-3068_JPG.rf.e155adbb55a296d724b33daf275d550e.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/valid/Leaf Blight/f4fbf07a-621f-430d-984a-f8ddc8edf931___FAM_L-Blight-1675_flipLR_JPG.rf.f6f3efabb1c14866cfda30356ea1b462.jpg,Leaf Blight,validation,3,validation
+/content/Grape-Desease-Classification-1/valid/ESCA/c3209ea5-fcee-4a5f-8030-b7c1006dc4c4___FAM_B-Msls-1316_flipLR_JPG.rf.a9c4e40aecb95286fe8b46be890908b6.jpg,ESCA,validation,1,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/5915c9ee-e086-4a22-aab5-a4ad14b155d1___FAM_L-Blight-1529_JPG.rf.f9760aca8b549ad8e626e05c7050dcda.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/test/Healthy/36add77f-5e02-41b0-97e7-b1c14f91acfc___Mt-N-V_HL-6120_new30degFlipLR_JPG.rf.5342386b56dc9c5e42bb83db5bf701ca.jpg,Healthy,test,2,validation
+/content/Grape-Desease-Classification-1/train/Healthy/0f7500d4-cf47-4f9f-a505-455a4f7ca2e6___Mt-N-V_HL-9043_90deg_JPG.rf.6a4d70616efa9c4af7ab3bcb22f3dba3.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/valid/Black Rot/a71b79c9-e226-4e66-b83a-8846f6239f44___FAM_B-Rot-0698_flipLR_JPG.rf.829bd90aa47c72c0c316d8cc4f666282.jpg,Black Rot,validation,0,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/8faec254-2c75-4edd-bfd7-65e8415ea893___FAM_B-Rot-3278_flipLR_JPG.rf.de5732fca6a1cdd6570fab15d02caa63.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/ESCA/6aaeaa60-f3f5-4c56-bb99-45134b9ac11a___FAM_B-Msls-1870_JPG.rf.032c5c76289dd449d6ebcbcf1718c986.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/fed74aa9-511b-4958-824b-41066b2e5406___Mt-N-V_HL-8918_270deg_JPG.rf.6bf9ab3f3f5f136c39994aa825cb789c.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/ESCA/6613b6b4-99c0-4e52-9dd2-317646885c87___FAM_B-Msls-1774_JPG.rf.656306c491aa90f331a15748c884c678.jpg,ESCA,train,1,validation
+/content/Grape-Desease-Classification-1/train/Healthy/8b8654fb-cbc0-4761-9d86-1982c9fe1609___Mt-N-V_HL-8962_JPG.rf.57cccae83b12c381826c3cb587c55e72.jpg,Healthy,train,2,validation
+/content/Grape-Desease-Classification-1/train/Black Rot/909f6356-9913-4d2f-bf8e-8dd29499ac82___FAM_B-Rot-0576_flipLR_JPG.rf.092fd02d83c78f657638326a83237686.jpg,Black Rot,train,0,validation
+/content/Grape-Desease-Classification-1/train/Leaf Blight/99a141ce-f3a2-4591-b742-f1517b3398e2___FAM_L-Blight-4498_flipLR_JPG.rf.14724771007aa644882328d86551d91b.jpg,Leaf Blight,train,3,validation
+/content/Grape-Desease-Classification-1/train/Healthy/c7728407-a18e-4fab-8190-b067de880aa5___Mt-N-V_HL-9010_90deg_JPG.rf.ac2be632daa65325efb7b5fe9c21df1d.jpg,Healthy,train,2,validation

@@ -1,0 +1,22 @@
+# Set default behavior to automatically normalize line endings on commit
+* text=auto
+
+# Source code and text files - enforce LF line endings on commit
+*.py text eol=lf
+*.json text eol=lf
+*.ino text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+
+# Binary files - preserve exact byte-for-byte state
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tflite binary
+
+# Large Binary Files (Deep Learning Models & Word Docs) - track with Git LFS
+*.keras filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.docx filter=lfs diff=lfs merge=lfs -text

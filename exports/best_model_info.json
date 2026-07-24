@@ -1,0 +1,23 @@
+{
+  "best_model": "MobileNetV2 Transfer Learning + Fine-Tuning",
+  "image_size": [
+    224,
+    224
+  ],
+  "num_classes": 4,
+  "class_names": [
+    "Black Rot",
+    "ESCA",
+    "Healthy",
+    "Leaf Blight"
+  ],
+  "metrics": {
+    "train_loss": 0.011917129158973694,
+    "train_accuracy": 0.995291531085968,
+    "val_loss": 0.014842843636870384,
+    "val_accuracy": 0.9955703020095825,
+    "test_loss": 0.022133683785796165,
+    "test_accuracy": 0.9922480583190918,
+    "fit_status": "GOOD FIT"
+  }
+}
